@@ -1,0 +1,159 @@
+{
+  "adversarial_verifier_checks": {
+    "anchor_10px_single_rejected": 0,
+    "anchor_8px_single_passes": 1,
+    "anchor_rms_only_violation_rejected": 0,
+    "boolean_rejected": 0,
+    "directory_target": 0,
+    "duplicate_key_rejected": 0,
+    "extra_board_rejected": 0,
+    "extra_out_dart_on_empty_rejected": 0,
+    "extra_top_field_rejected": 0,
+    "float_rejected": 0,
+    "invalid_utf8_rejected": 0,
+    "legacy_bed_B_rejected": 0,
+    "mirror_chirality_swap_rejected": 0,
+    "missing_board_rejected": 0,
+    "missing_file": 0,
+    "missing_single_dart_rejected": 0,
+    "nan_rejected": 0,
+    "oob_anchor_rejected": 0,
+    "oob_tip_rejected": 0,
+    "oracle_exact": 1,
+    "oversize_rejected": 0,
+    "reversed_dart_order_passes": 1,
+    "symlink_rejected": 0,
+    "tip_7px_inside_passes": 1,
+    "tip_9px_outside_rejected": 0,
+    "wrong_visit_score_rejected": 0
+  },
+  "classical_baselines": {
+    "barrel_nose_parallax_offset_16px": {
+      "anchor_max_px": 0.671048,
+      "anchor_rms_px": 0.3906,
+      "exact_boards": 2,
+      "exact_visit_scores": 28,
+      "matched_darts": 3,
+      "reward": 0,
+      "total_gt_darts": 69
+    },
+    "canny_hough_shaft_endpoints": {
+      "anchor_max_px": 0.671048,
+      "anchor_rms_px": 0.3906,
+      "exact_boards": 0,
+      "exact_visit_scores": 0,
+      "matched_darts": 0,
+      "reward": 0,
+      "total_gt_darts": 69
+    },
+    "constant_center_empty": {
+      "anchor_max_px": 736.895776,
+      "anchor_rms_px": 398.568977,
+      "exact_boards": 2,
+      "exact_visit_scores": 3,
+      "matched_darts": 0,
+      "reward": 0,
+      "total_gt_darts": 69
+    },
+    "difference_of_gaussians_peaks": {
+      "anchor_max_px": 0.671048,
+      "anchor_rms_px": 0.3906,
+      "exact_boards": 1,
+      "exact_visit_scores": 2,
+      "matched_darts": 0,
+      "reward": 0,
+      "total_gt_darts": 69
+    },
+    "hsv_circle_anchors_with_oracle_darts": {
+      "anchor_max_px": 647.275411,
+      "anchor_rms_px": 389.695752,
+      "exact_boards": 28,
+      "exact_visit_scores": 28,
+      "matched_darts": 69,
+      "reward": 0,
+      "total_gt_darts": 69
+    },
+    "local_median_anomaly_centroids": {
+      "anchor_max_px": 0.671048,
+      "anchor_rms_px": 0.3906,
+      "exact_boards": 0,
+      "exact_visit_scores": 0,
+      "matched_darts": 0,
+      "reward": 0,
+      "total_gt_darts": 69
+    },
+    "morphological_tophat_glints": {
+      "anchor_max_px": 0.671048,
+      "anchor_rms_px": 0.3906,
+      "exact_boards": 1,
+      "exact_visit_scores": 2,
+      "matched_darts": 0,
+      "reward": 0,
+      "total_gt_darts": 69
+    },
+    "shi_tomasi_corners": {
+      "anchor_max_px": 0.671048,
+      "anchor_rms_px": 0.3906,
+      "exact_boards": 1,
+      "exact_visit_scores": 1,
+      "matched_darts": 0,
+      "reward": 0,
+      "total_gt_darts": 69
+    },
+    "single_anchor_isotropic_circle_extrapolation": {
+      "anchor_max_px": 39.524843,
+      "anchor_rms_px": 8.903355,
+      "exact_boards": 28,
+      "exact_visit_scores": 28,
+      "matched_darts": 69,
+      "reward": 0,
+      "total_gt_darts": 69
+    },
+    "unmirrored_d4_assumption": {
+      "anchor_max_px": 603.638706,
+      "anchor_rms_px": 267.698231,
+      "exact_boards": 28,
+      "exact_visit_scores": 28,
+      "matched_darts": 69,
+      "reward": 0,
+      "total_gt_darts": 69
+    }
+  },
+  "shell_gates": {
+    "nop_reward": 0,
+    "oracle_reward": 1,
+    "python39_compat_oracle_reward": 1
+  },
+  "summary": {
+    "anchor_tip_homography_bed_discrepancies": 0,
+    "bed_family_counts": {
+      "D": 3,
+      "DB": 1,
+      "OB": 3,
+      "OUT": 3,
+      "S": 43,
+      "T": 16
+    },
+    "d1_windows": 16,
+    "d2_dslr_windows": 12,
+    "distinct_capture_sessions": 28,
+    "empty_control_windows": 2,
+    "min_true_wire_clearance_mm_all": 2.64,
+    "min_true_wire_clearance_mm_non_db": 3.337,
+    "mirrored_windows": 14,
+    "off_frame_projective_anchors": 84,
+    "png_chunks": [
+      "IHDR",
+      "IDAT",
+      "IEND"
+    ],
+    "reproducible_rebuild_files_verified": 30,
+    "total_asset_bytes": 13575954,
+    "total_darts": 69,
+    "total_projective_anchors": 140,
+    "unmirrored_windows": 14,
+    "windows": 28
+  },
+  "task": "vle/game-dartboard-tip-audit-001",
+  "version": "0.2.0"
+}

@@ -1,0 +1,160 @@
+{
+  "task_id": "vle/game-dartboard-tip-audit-001",
+  "version": "0.2.0",
+  "coplanar_5point_overdetermination_check": {
+    "description": "Each window's 4 outer-double wire intersections (top_20_5, bottom_17_3, left_11_8, right_13_6) uniquely determine the planar projective homography H_4 and the P^2 spider-diameter intersection at board center (0,0) without reading the annotated bull keypoint.",
+    "windows_checked": 28,
+    "homography_4pt_to_annotated_bull_residual_px": {
+      "mean": 0.0002,
+      "median": 0.0001,
+      "rms": 0.0003,
+      "p95": 0.0005,
+      "max": 0.0006
+    },
+    "spider_diameter_cross_to_annotated_bull_residual_px": {
+      "mean": 0.0002,
+      "median": 0.0002,
+      "rms": 0.0003,
+      "p95": 0.0006,
+      "max": 0.0006
+    },
+    "tolerance_safety_factors": {
+      "anchor_rms_gate_5px_over_empirical_bull_rms": 15195.27,
+      "anchor_max_gate_9px_over_empirical_bull_max": 15767.86
+    },
+    "per_window_residuals_px": {
+      "01.png": {
+        "homography_4pt_bull_residual_px": 0.0,
+        "diameter_intersection_bull_residual_px": 0.0
+      },
+      "02.png": {
+        "homography_4pt_bull_residual_px": 0.0006,
+        "diameter_intersection_bull_residual_px": 0.0006
+      },
+      "03.png": {
+        "homography_4pt_bull_residual_px": 0.0004,
+        "diameter_intersection_bull_residual_px": 0.0004
+      },
+      "04.png": {
+        "homography_4pt_bull_residual_px": 0.0,
+        "diameter_intersection_bull_residual_px": 0.0
+      },
+      "05.png": {
+        "homography_4pt_bull_residual_px": 0.0003,
+        "diameter_intersection_bull_residual_px": 0.0003
+      },
+      "06.png": {
+        "homography_4pt_bull_residual_px": 0.0,
+        "diameter_intersection_bull_residual_px": 0.0
+      },
+      "07.png": {
+        "homography_4pt_bull_residual_px": 0.0,
+        "diameter_intersection_bull_residual_px": 0.0
+      },
+      "08.png": {
+        "homography_4pt_bull_residual_px": 0.0005,
+        "diameter_intersection_bull_residual_px": 0.0005
+      },
+      "09.png": {
+        "homography_4pt_bull_residual_px": 0.0,
+        "diameter_intersection_bull_residual_px": 0.0001
+      },
+      "10.png": {
+        "homography_4pt_bull_residual_px": 0.0,
+        "diameter_intersection_bull_residual_px": 0.0
+      },
+      "11.png": {
+        "homography_4pt_bull_residual_px": 0.0,
+        "diameter_intersection_bull_residual_px": 0.0
+      },
+      "12.png": {
+        "homography_4pt_bull_residual_px": 0.0,
+        "diameter_intersection_bull_residual_px": 0.0
+      },
+      "13.png": {
+        "homography_4pt_bull_residual_px": 0.0,
+        "diameter_intersection_bull_residual_px": 0.0
+      },
+      "14.png": {
+        "homography_4pt_bull_residual_px": 0.0,
+        "diameter_intersection_bull_residual_px": 0.0
+      },
+      "15.png": {
+        "homography_4pt_bull_residual_px": 0.0005,
+        "diameter_intersection_bull_residual_px": 0.0005
+      },
+      "16.png": {
+        "homography_4pt_bull_residual_px": 0.0005,
+        "diameter_intersection_bull_residual_px": 0.0005
+      },
+      "17.png": {
+        "homography_4pt_bull_residual_px": 0.0,
+        "diameter_intersection_bull_residual_px": 0.0
+      },
+      "18.png": {
+        "homography_4pt_bull_residual_px": 0.0,
+        "diameter_intersection_bull_residual_px": 0.0
+      },
+      "19.png": {
+        "homography_4pt_bull_residual_px": 0.0006,
+        "diameter_intersection_bull_residual_px": 0.0006
+      },
+      "20.png": {
+        "homography_4pt_bull_residual_px": 0.0004,
+        "diameter_intersection_bull_residual_px": 0.0004
+      },
+      "21.png": {
+        "homography_4pt_bull_residual_px": 0.0005,
+        "diameter_intersection_bull_residual_px": 0.0005
+      },
+      "22.png": {
+        "homography_4pt_bull_residual_px": 0.0,
+        "diameter_intersection_bull_residual_px": 0.0
+      },
+      "23.png": {
+        "homography_4pt_bull_residual_px": 0.0005,
+        "diameter_intersection_bull_residual_px": 0.0005
+      },
+      "24.png": {
+        "homography_4pt_bull_residual_px": 0.0002,
+        "diameter_intersection_bull_residual_px": 0.0003
+      },
+      "25.png": {
+        "homography_4pt_bull_residual_px": 0.0,
+        "diameter_intersection_bull_residual_px": 0.0
+      },
+      "26.png": {
+        "homography_4pt_bull_residual_px": 0.0004,
+        "diameter_intersection_bull_residual_px": 0.0004
+      },
+      "27.png": {
+        "homography_4pt_bull_residual_px": 0.0005,
+        "diameter_intersection_bull_residual_px": 0.0005
+      },
+      "28.png": {
+        "homography_4pt_bull_residual_px": 0.0005,
+        "diameter_intersection_bull_residual_px": 0.0005
+      }
+    }
+  },
+  "monte_carlo_perturbation_stability": {
+    "sigma_1.0px": {
+      "trials": 500,
+      "total_dart_evaluations": 34500,
+      "bed_classification_flips": 0,
+      "bed_invariance_rate": 1.0,
+      "verifier_reward_1_pass_rate": 1.0,
+      "worst_trial_anchor_rms_px": 1.6694,
+      "worst_trial_tip_error_px": 4.7851
+    },
+    "sigma_1.5px": {
+      "trials": 500,
+      "total_dart_evaluations": 34500,
+      "bed_classification_flips": 10,
+      "bed_invariance_rate": 0.99971,
+      "verifier_reward_1_pass_rate": 0.98,
+      "worst_trial_anchor_rms_px": 2.4567,
+      "worst_trial_tip_error_px": 6.7515
+    }
+  }
+}

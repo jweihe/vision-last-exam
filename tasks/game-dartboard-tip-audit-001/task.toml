@@ -1,0 +1,40 @@
+schema_version = "1.4"
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/game-dartboard-tip-audit-001"
+version = "0.2.0"
+description = "Recover full dartboard projective anchors under unknown D4 window orientations and audit every steel-tip sisal entry point, scoring bed, and visit total across 28 cropped photographs."
+keywords = ["vle", "game", "D08", "darts", "projective-homography", "keypoint-localization", "parallax"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D08 Games & Magic"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "ieee-dataport"
+source_id = "10.21227/be3t-1m42"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 28
+image_resolution = "500x500"
+reward_rule = "Binary pass/fail. Require all 140 projective anchors (including off-frame rim wire intersections) within 5.0 px RMS and 9.0 px max error, plus exact visit scores and a bed-exact 1-to-1 match within 8.0 px for every dart needle-entry tip across all 28 windows."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

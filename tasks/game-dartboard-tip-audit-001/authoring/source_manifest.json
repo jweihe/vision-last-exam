@@ -1,0 +1,1756 @@
+{
+  "items": [
+    {
+      "asset_bytes": 437512,
+      "asset_sha256": "ccd4e262499439879e224c391c7883a9513880e38eae5dc39277173ceb51c653",
+      "crop_x0": 140,
+      "crop_y0": 280,
+      "d4_group": 0,
+      "filename": "01.png",
+      "mirrored": false,
+      "raw_bull_px": [
+        400.0,
+        400.0
+      ],
+      "raw_cal_px": [
+        [
+          352.542,
+          102.384
+        ],
+        [
+          447.458,
+          697.616
+        ],
+        [
+          102.197,
+          447.428
+        ],
+        [
+          697.803,
+          352.572
+        ]
+      ],
+      "raw_darts": [
+        {
+          "bed": "T19",
+          "dist_mm": 103.19,
+          "points": 57,
+          "tip": [
+            339.485,
+            572.647
+          ],
+          "wire_mm": 4.21
+        },
+        {
+          "bed": "T16",
+          "dist_mm": 102.598,
+          "points": 48,
+          "tip": [
+            254.614,
+            509.41
+          ],
+          "wire_mm": 4.802
+        },
+        {
+          "bed": "S19",
+          "dist_mm": 43.98,
+          "points": 19,
+          "tip": [
+            381.67,
+            475.784
+          ],
+          "wire_mm": 3.56
+        }
+      ],
+      "source_folder": "d1_02_23_2020",
+      "source_image": "IMG_6165.JPG",
+      "source_row_index": 4949,
+      "source_sha256": "1c34ab345dba622539d217c31810e7dd36a9545be0ea4611d515d412e4c19fb6",
+      "window_size": 500
+    },
+    {
+      "asset_bytes": 554719,
+      "asset_sha256": "d4d0a145215f0bf322f916c9cec4c3b00503f30584e6b9e98397904e2c9b6034",
+      "crop_x0": 150,
+      "crop_y0": 0,
+      "d4_group": 0,
+      "filename": "02.png",
+      "mirrored": false,
+      "raw_bull_px": [
+        393.605,
+        396.818
+      ],
+      "raw_cal_px": [
+        [
+          344.644,
+          114.267
+        ],
+        [
+          445.783,
+          697.928
+        ],
+        [
+          127.697,
+          469.404
+        ],
+        [
+          682.03,
+          318.085
+        ]
+      ],
+      "raw_darts": [
+        {
+          "bed": "S12",
+          "dist_mm": 126.669,
+          "points": 12,
+          "tip": [
+            289.056,
+            219.264
+          ],
+          "wire_mm": 5.891
+        },
+        {
+          "bed": "S9",
+          "dist_mm": 138.276,
+          "points": 9,
+          "tip": [
+            227.292,
+            256.322
+          ],
+          "wire_mm": 6.805
+        }
+      ],
+      "source_folder": "d2_02_23_2021",
+      "source_image": "DSC_0034.JPG",
+      "source_row_index": 15408,
+      "source_sha256": "5c0f175c58adcdff63b0606f54f64fe18ff88300dd353c6e2558e0520f78211b",
+      "window_size": 500
+    },
+    {
+      "asset_bytes": 573739,
+      "asset_sha256": "2b41be3da28ee756298497152a4190a45bae33af14a9038a0b491dde46c72584",
+      "crop_x0": 0,
+      "crop_y0": 170,
+      "d4_group": 4,
+      "filename": "03.png",
+      "mirrored": true,
+      "raw_bull_px": [
+        398.428,
+        398.51
+      ],
+      "raw_cal_px": [
+        [
+          343.683,
+          110.156
+        ],
+        [
+          454.49,
+          693.8
+        ],
+        [
+          106.24,
+          455.839
+        ],
+        [
+          695.586,
+          340.205
+        ]
+      ],
+      "raw_darts": [
+        {
+          "bed": "S8",
+          "dist_mm": 132.219,
+          "points": 8,
+          "tip": [
+            189.041,
+            500.266
+          ],
+          "wire_mm": 6.926
+        },
+        {
+          "bed": "D16",
+          "dist_mm": 165.516,
+          "points": 32,
+          "tip": [
+            159.209,
+            565.386
+          ],
+          "wire_mm": 4.484
+        },
+        {
+          "bed": "S7",
+          "dist_mm": 140.887,
+          "points": 7,
+          "tip": [
+            263.318,
+            607.379
+          ],
+          "wire_mm": 18.393
+        }
+      ],
+      "source_folder": "d2_02_10_2021_2",
+      "source_image": "DSC_0024.JPG",
+      "source_row_index": 15202,
+      "source_sha256": "72582c8e470eb60f6b4016f158052636ef9cd8531e1fd6d62b1db2432690ba7d",
+      "window_size": 500
+    },
+    {
+      "asset_bytes": 449107,
+      "asset_sha256": "5cc6c9e19629d2d72fba325af158d3db978d00fd365806fffdd9c528c3eaf7a6",
+      "crop_x0": 140,
+      "crop_y0": 280,
+      "d4_group": 5,
+      "filename": "04.png",
+      "mirrored": true,
+      "raw_bull_px": [
+        400.0,
+        400.0
+      ],
+      "raw_cal_px": [
+        [
+          352.756,
+          102.295
+        ],
+        [
+          447.244,
+          697.705
+        ],
+        [
+          102.1,
+          447.213
+        ],
+        [
+          697.9,
+          352.787
+        ]
+      ],
+      "raw_darts": [
+        {
+          "bed": "OB",
+          "dist_mm": 12.339,
+          "points": 25,
+          "tip": [
+            382.677,
+            386.623
+          ],
+          "wire_mm": 3.561
+        },
+        {
+          "bed": "DB",
+          "dist_mm": 3.71,
+          "points": 50,
+          "tip": [
+            399.475,
+            406.557
+          ],
+          "wire_mm": 2.64
+        },
+        {
+          "bed": "S15",
+          "dist_mm": 56.788,
+          "points": 15,
+          "tip": [
+            484.514,
+            454.82
+          ],
+          "wire_mm": 5.934
+        }
+      ],
+      "source_folder": "d1_02_25_2020",
+      "source_image": "IMG_7731.JPG",
+      "source_row_index": 6508,
+      "source_sha256": "acc4891f0f67677a51c86b210bef44d0761e7e633dded967eb193b6fbcfc27cc",
+      "window_size": 500
+    },
+    {
+      "asset_bytes": 556570,
+      "asset_sha256": "7d7b73e81af02e56af399ae468d98518ac1fb51066d2e89e846e643413620255",
+      "crop_x0": 140,
+      "crop_y0": 300,
+      "d4_group": 1,
+      "filename": "05.png",
+      "mirrored": false,
+      "raw_bull_px": [
+        396.521,
+        399.053
+      ],
+      "raw_cal_px": [
+        [
+          341.198,
+          107.388
+        ],
+        [
+          452.995,
+          696.784
+        ],
+        [
+          111.071,
+          458.409
+        ],
+        [
+          694.737,
+          337.042
+        ]
+      ],
+      "raw_darts": [
+        {
+          "bed": "OUT",
+          "dist_mm": 180.896,
+          "points": 0,
+          "tip": [
+            512.523,
+            700.418
+          ],
+          "wire_mm": 10.896
+        }
+      ],
+      "source_folder": "d2_03_08_2020",
+      "source_image": "DSC_0064.JPG",
+      "source_row_index": 15602,
+      "source_sha256": "48455ef611eae0801870a3c4df8c86628dcfb9eda75a3d5f8d6bd4ffbf793f90",
+      "window_size": 500
+    },
+    {
+      "asset_bytes": 435322,
+      "asset_sha256": "0c8712ffa4cf9d1d3ded000d210db73f3d2b53ce733c8eac1c79d30b9d6152b8",
+      "crop_x0": 300,
+      "crop_y0": 140,
+      "d4_group": 6,
+      "filename": "06.png",
+      "mirrored": true,
+      "raw_bull_px": [
+        400.0,
+        400.0
+      ],
+      "raw_cal_px": [
+        [
+          352.509,
+          102.263
+        ],
+        [
+          447.491,
+          697.737
+        ],
+        [
+          102.081,
+          447.462
+        ],
+        [
+          697.919,
+          352.538
+        ]
+      ],
+      "raw_darts": [
+        {
+          "bed": "T6",
+          "dist_mm": 103.637,
+          "points": 18,
+          "tip": [
+            582.619,
+            421.774
+          ],
+          "wire_mm": 3.763
+        },
+        {
+          "bed": "S6",
+          "dist_mm": 112.801,
+          "points": 6,
+          "tip": [
+            599.755,
+            412.966
+          ],
+          "wire_mm": 5.401
+        }
+      ],
+      "source_folder": "d1_02_06_2020",
+      "source_image": "IMG_1617.JPG",
+      "source_row_index": 536,
+      "source_sha256": "c9a636a82cf317352835d158c98a9394bd02cfabeae8efbbee695db19e766cd9",
+      "window_size": 500
+    },
+    {
+      "asset_bytes": 473154,
+      "asset_sha256": "9a2d9539ad7ab2f9d34836f30b85f53ab406bcfcfe5f5552426ebd11c19edb4b",
+      "crop_x0": 140,
+      "crop_y0": 280,
+      "d4_group": 1,
+      "filename": "07.png",
+      "mirrored": false,
+      "raw_bull_px": [
+        400.0,
+        400.0
+      ],
+      "raw_cal_px": [
+        [
+          355.15,
+          101.761
+        ],
+        [
+          444.85,
+          698.239
+        ],
+        [
+          101.956,
+          444.879
+        ],
+        [
+          698.044,
+          355.121
+        ]
+      ],
+      "raw_darts": [
+        {
+          "bed": "S15",
+          "dist_mm": 44.509,
+          "points": 15,
+          "tip": [
+            459.452,
+            451.924
+          ],
+          "wire_mm": 3.359
+        },
+        {
+          "bed": "OB",
+          "dist_mm": 10.309,
+          "points": 25,
+          "tip": [
+            386.441,
+            387.736
+          ],
+          "wire_mm": 3.959
+        },
+        {
+          "bed": "OB",
+          "dist_mm": 12.563,
+          "points": 25,
+          "tip": [
+            419.817,
+            410.176
+          ],
+          "wire_mm": 3.337
+        }
+      ],
+      "source_folder": "d1_03_07_2020",
+      "source_image": "IMG_0891.JPG",
+      "source_row_index": 8811,
+      "source_sha256": "0505feb16c1837edb3431386cd1e2eca24341ebb4c9293afd68c8d6735ae8114",
+      "window_size": 500
+    },
+    {
+      "asset_bytes": 564717,
+      "asset_sha256": "2470730a3ab7d27a5b268d9272514e579f4995fdc494d2f8d00df2762b55847e",
+      "crop_x0": 300,
+      "crop_y0": 130,
+      "d4_group": 3,
+      "filename": "08.png",
+      "mirrored": false,
+      "raw_bull_px": [
+        396.332,
+        398.755
+      ],
+      "raw_cal_px": [
+        [
+          342.15,
+          108.673
+        ],
+        [
+          452.055,
+          697.091
+        ],
+        [
+          115.977,
+          463.285
+        ],
+        [
+          689.798,
+          331.208
+        ]
+      ],
+      "raw_darts": [
+        {
+          "bed": "S6",
+          "dist_mm": 126.751,
+          "points": 6,
+          "tip": [
+            617.694,
+            408.23
+          ],
+          "wire_mm": 6.597
+        },
+        {
+          "bed": "S6",
+          "dist_mm": 116.53,
+          "points": 6,
+          "tip": [
+            599.204,
+            411.697
+          ],
+          "wire_mm": 3.713
+        },
+        {
+          "bed": "S6",
+          "dist_mm": 144.096,
+          "points": 6,
+          "tip": [
+            648.897,
+            405.341
+          ],
+          "wire_mm": 9.821
+        }
+      ],
+      "source_folder": "d2_02_10_2021",
+      "source_image": "DSC_0018.JPG",
+      "source_row_index": 15156,
+      "source_sha256": "e5a1ec6b41639ede16b9b1dc63d09b3ad0130205afbeb2b77ba96678139b3389",
+      "window_size": 500
+    },
+    {
+      "asset_bytes": 568821,
+      "asset_sha256": "3bb61ad69991a027135a2813bf79b596a5cdd8bc9bb8425e059d500478e5515b",
+      "crop_x0": 0,
+      "crop_y0": 140,
+      "d4_group": 2,
+      "filename": "09.png",
+      "mirrored": false,
+      "raw_bull_px": [
+        397.885,
+        398.549
+      ],
+      "raw_cal_px": [
+        [
+          345.171,
+          109.678
+        ],
+        [
+          451.848,
+          694.265
+        ],
+        [
+          107.199,
+          454.83
+        ],
+        [
+          695.611,
+          340.905
+        ]
+      ],
+      "raw_darts": [
+        {
+          "bed": "D11",
+          "dist_mm": 164.498,
+          "points": 22,
+          "tip": [
+            112.425,
+            406.801
+          ],
+          "wire_mm": 4.498
+        },
+        {
+          "bed": "S11",
+          "dist_mm": 130.709,
+          "points": 11,
+          "tip": [
+            171.282,
+            422.722
+          ],
+          "wire_mm": 11.178
+        },
+        {
+          "bed": "S8",
+          "dist_mm": 131.402,
+          "points": 8,
+          "tip": [
+            174.659,
+            452.634
+          ],
+          "wire_mm": 6.158
+        }
+      ],
+      "source_folder": "d2_02_05_2021",
+      "source_image": "DSC_0024.JPG",
+      "source_row_index": 15111,
+      "source_sha256": "fbad0f7013338651994e66d76fa9b1573e9422af7e3f1917f51e8565620df7a0",
+      "window_size": 500
+    },
+    {
+      "asset_bytes": 443395,
+      "asset_sha256": "520d4684b78e5aecd030b894442ca69506067aebd10b929423c4fa5e1f33566e",
+      "crop_x0": 160,
+      "crop_y0": 0,
+      "d4_group": 7,
+      "filename": "10.png",
+      "mirrored": true,
+      "raw_bull_px": [
+        400.0,
+        400.0
+      ],
+      "raw_cal_px": [
+        [
+          353.774,
+          102.071
+        ],
+        [
+          446.226,
+          697.929
+        ],
+        [
+          102.071,
+          446.226
+        ],
+        [
+          697.929,
+          353.774
+        ]
+      ],
+      "raw_darts": [
+        {
+          "bed": "S1",
+          "dist_mm": 143.944,
+          "points": 1,
+          "tip": [
+            494.856,
+            162.993
+          ],
+          "wire_mm": 13.466
+        },
+        {
+          "bed": "T18",
+          "dist_mm": 102.59,
+          "points": 54,
+          "tip": [
+            502.338,
+            249.566
+          ],
+          "wire_mm": 4.81
+        },
+        {
+          "bed": "S1",
+          "dist_mm": 124.486,
+          "points": 1,
+          "tip": [
+            475.084,
+            192.385
+          ],
+          "wire_mm": 15.813
+        }
+      ],
+      "source_folder": "d1_03_13_2020",
+      "source_image": "IMG_2175.JPG",
+      "source_row_index": 10137,
+      "source_sha256": "7ad3c063f1519f81972e1bc40ff4cadd44494430cf576baff8ac5c33b2369729",
+      "window_size": 500
+    },
+    {
+      "asset_bytes": 421699,
+      "asset_sha256": "146330c7d1b9ebbbcebad0770803bb0bbfcf56cd8242d435ea9ac8a875c07f2f",
+      "crop_x0": 280,
+      "crop_y0": 140,
+      "d4_group": 1,
+      "filename": "11.png",
+      "mirrored": false,
+      "raw_bull_px": [
+        400.0,
+        400.0
+      ],
+      "raw_cal_px": [
+        [
+          352.823,
+          102.32
+        ],
+        [
+          447.177,
+          697.68
+        ],
+        [
+          102.133,
+          447.147
+        ],
+        [
+          697.867,
+          352.853
+        ]
+      ],
+      "raw_darts": [
+        {
+          "bed": "T4",
+          "dist_mm": 101.144,
+          "points": 12,
+          "tip": [
+            548.557,
+            299.436
+          ],
+          "wire_mm": 3.744
+        },
+        {
+          "bed": "S4",
+          "dist_mm": 120.579,
+          "points": 4,
+          "tip": [
+            566.123,
+            265.329
+          ],
+          "wire_mm": 12.503
+        },
+        {
+          "bed": "S4",
+          "dist_mm": 138.474,
+          "points": 4,
+          "tip": [
+            600.251,
+            257.806
+          ],
+          "wire_mm": 20.216
+        }
+      ],
+      "source_folder": "d1_02_24_2020",
+      "source_image": "IMG_6930.JPG",
+      "source_row_index": 5708,
+      "source_sha256": "4d60831823da2c8998781a5f753cd0ab12e2e0c5e15a9af7d3f84a0a497bd8c9",
+      "window_size": 500
+    },
+    {
+      "asset_bytes": 392082,
+      "asset_sha256": "59c0a7d72d7abec220571191cda86343cf783430f192ef38e6adbc8f877f1357",
+      "crop_x0": 280,
+      "crop_y0": 160,
+      "d4_group": 5,
+      "filename": "12.png",
+      "mirrored": true,
+      "raw_bull_px": [
+        400.0,
+        400.0
+      ],
+      "raw_cal_px": [
+        [
+          350.832,
+          102.433
+        ],
+        [
+          449.168,
+          697.567
+        ],
+        [
+          102.433,
+          449.168
+        ],
+        [
+          697.567,
+          350.832
+        ]
+      ],
+      "raw_darts": [
+        {
+          "bed": "S17",
+          "dist_mm": 90.867,
+          "points": 17,
+          "tip": [
+            458.899,
+            550.064
+          ],
+          "wire_mm": 6.533
+        },
+        {
+          "bed": "S15",
+          "dist_mm": 124.091,
+          "points": 15,
+          "tip": [
+            567.478,
+            542.894
+          ],
+          "wire_mm": 8.973
+        },
+        {
+          "bed": "S17",
+          "dist_mm": 77.901,
+          "points": 17,
+          "tip": [
+            453.265,
+            527.529
+          ],
+          "wire_mm": 6.401
+        }
+      ],
+      "source_folder": "d1_02_15_2020",
+      "source_image": "IMG_2629.JPG",
+      "source_row_index": 1528,
+      "source_sha256": "83d99772072f1dea8505463baf31516fcda5ece8c442e92614d7f27dc5ce13ef",
+      "window_size": 500
+    },
+    {
+      "asset_bytes": 563827,
+      "asset_sha256": "72b65a92fabb968807a34592c50721df013f2cc4933a9ee456549a463add29d3",
+      "crop_x0": 150,
+      "crop_y0": 280,
+      "d4_group": 2,
+      "filename": "13.png",
+      "mirrored": false,
+      "raw_bull_px": [
+        402.78,
+        398.808
+      ],
+      "raw_cal_px": [
+        [
+          340.649,
+          105.59
+        ],
+        [
+          465.407,
+          694.367
+        ],
+        [
+          104.826,
+          458.552
+        ],
+        [
+          689.059,
+          341.405
+        ]
+      ],
+      "raw_darts": [
+        {
+          "bed": "T13",
+          "dist_mm": 101.753,
+          "points": 39,
+          "tip": [
+            572.669,
+            352.815
+          ],
+          "wire_mm": 4.353
+        },
+        {
+          "bed": "S6",
+          "dist_mm": 46.306,
+          "points": 6,
+          "tip": [
+            483.664,
+            397.696
+          ],
+          "wire_mm": 6.072
+        },
+        {
+          "bed": "S7",
+          "dist_mm": 60.003,
+          "points": 7,
+          "tip": [
+            336.845,
+            481.373
+          ],
+          "wire_mm": 3.667
+        }
+      ],
+      "source_folder": "d2_02_03_2021",
+      "source_image": "DSC_0550.JPG",
+      "source_row_index": 15007,
+      "source_sha256": "cbeb8904b577f130915a0632daeb334eafce318a8dfacb94f32b086c3d4c0f82",
+      "window_size": 500
+    },
+    {
+      "asset_bytes": 404121,
+      "asset_sha256": "941706acb359a44f70863603414e93b58fff0401bd2458287efd6c410b23841e",
+      "crop_x0": 0,
+      "crop_y0": 160,
+      "d4_group": 3,
+      "filename": "14.png",
+      "mirrored": false,
+      "raw_bull_px": [
+        400.0,
+        400.0
+      ],
+      "raw_cal_px": [
+        [
+          352.061,
+          102.408
+        ],
+        [
+          447.939,
+          697.592
+        ],
+        [
+          102.219,
+          447.909
+        ],
+        [
+          697.781,
+          352.091
+        ]
+      ],
+      "raw_darts": [
+        {
+          "bed": "S16",
+          "dist_mm": 151.46,
+          "points": 16,
+          "tip": [
+            179.581,
+            553.612
+          ],
+          "wire_mm": 8.54
+        },
+        {
+          "bed": "S16",
+          "dist_mm": 140.882,
+          "points": 16,
+          "tip": [
+            191.249,
+            537.389
+          ],
+          "wire_mm": 15.269
+        }
+      ],
+      "source_folder": "d1_02_19_2020",
+      "source_image": "IMG_4049.JPG",
+      "source_row_index": 2862,
+      "source_sha256": "91dcbef6a9326c4b97266b6aabdfde67ed3b61412f7c2f2c79a7617e7024e8ec",
+      "window_size": 500
+    },
+    {
+      "asset_bytes": 410655,
+      "asset_sha256": "39ea86b1050f78438edb3a710a1f05a47c6f8948c76b89e679f3549948432c95",
+      "crop_x0": 0,
+      "crop_y0": 140,
+      "d4_group": 3,
+      "filename": "15.png",
+      "mirrored": false,
+      "raw_bull_px": [
+        400.0,
+        399.838
+      ],
+      "raw_cal_px": [
+        [
+          348.023,
+          102.825
+        ],
+        [
+          451.977,
+          696.852
+        ],
+        [
+          102.986,
+          451.816
+        ],
+        [
+          697.014,
+          347.861
+        ]
+      ],
+      "raw_darts": [],
+      "source_folder": "d1_02_04_2020",
+      "source_image": "IMG_1081.JPG",
+      "source_row_index": 0,
+      "source_sha256": "2031800b1c0627be0e9ca33a45557edd735c7e2debd94ed661df7136d5bdcabe",
+      "window_size": 500
+    },
+    {
+      "asset_bytes": 548851,
+      "asset_sha256": "d2615bda2055765f7036e84b94cd6187d044179426ee47572e95d659096efb85",
+      "crop_x0": 150,
+      "crop_y0": 300,
+      "d4_group": 7,
+      "filename": "16.png",
+      "mirrored": true,
+      "raw_bull_px": [
+        402.739,
+        396.782
+      ],
+      "raw_cal_px": [
+        [
+          351.561,
+          110.089
+        ],
+        [
+          455.849,
+          694.303
+        ],
+        [
+          101.818,
+          444.475
+        ],
+        [
+          690.772,
+          351.132
+        ]
+      ],
+      "raw_darts": [
+        {
+          "bed": "T2",
+          "dist_mm": 101.836,
+          "points": 6,
+          "tip": [
+            517.873,
+            535.072
+          ],
+          "wire_mm": 4.436
+        },
+        {
+          "bed": "T3",
+          "dist_mm": 101.505,
+          "points": 9,
+          "tip": [
+            389.983,
+            575.154
+          ],
+          "wire_mm": 4.105
+        },
+        {
+          "bed": "D17",
+          "dist_mm": 166.659,
+          "points": 34,
+          "tip": [
+            510.738,
+            672.34
+          ],
+          "wire_mm": 3.341
+        }
+      ],
+      "source_folder": "d2_02_16_2021_2",
+      "source_image": "DSC_0051.JPG",
+      "source_row_index": 15382,
+      "source_sha256": "705d2a23b54ccedcdcf4897635d5c2d825d34e5c3532ff20f1cf66d51912fffe",
+      "window_size": 500
+    },
+    {
+      "asset_bytes": 440443,
+      "asset_sha256": "b8d98c859d71db4231a1bb66ab41dd7802cca4208366dde9028d705fda987381",
+      "crop_x0": 160,
+      "crop_y0": 280,
+      "d4_group": 2,
+      "filename": "17.png",
+      "mirrored": false,
+      "raw_bull_px": [
+        400.0,
+        400.0
+      ],
+      "raw_cal_px": [
+        [
+          351.499,
+          102.216
+        ],
+        [
+          448.501,
+          697.784
+        ],
+        [
+          102.216,
+          448.501
+        ],
+        [
+          697.784,
+          351.499
+        ]
+      ],
+      "raw_darts": [
+        {
+          "bed": "S17",
+          "dist_mm": 76.401,
+          "points": 17,
+          "tip": [
+            452.151,
+            525.163
+          ],
+          "wire_mm": 6.168
+        },
+        {
+          "bed": "S19",
+          "dist_mm": 121.45,
+          "points": 19,
+          "tip": [
+            349.935,
+            609.648
+          ],
+          "wire_mm": 9.913
+        },
+        {
+          "bed": "S15",
+          "dist_mm": 154.97,
+          "points": 15,
+          "tip": [
+            603.39,
+            585.137
+          ],
+          "wire_mm": 5.03
+        }
+      ],
+      "source_folder": "d1_02_17_2020",
+      "source_image": "IMG_3232.JPG",
+      "source_row_index": 2052,
+      "source_sha256": "5cad210894cddfef72acc5545a181a7788938d795a0bda04c22cad0c8e373b63",
+      "window_size": 500
+    },
+    {
+      "asset_bytes": 439646,
+      "asset_sha256": "ceb562d86d24d74ad4fe638a9f8f327761909a55aaae83cfa1dfa8d79b967f85",
+      "crop_x0": 160,
+      "crop_y0": 290,
+      "d4_group": 4,
+      "filename": "18.png",
+      "mirrored": true,
+      "raw_bull_px": [
+        400.0,
+        400.0
+      ],
+      "raw_cal_px": [
+        [
+          351.676,
+          102.214
+        ],
+        [
+          448.324,
+          697.786
+        ],
+        [
+          102.214,
+          448.324
+        ],
+        [
+          697.786,
+          351.676
+        ]
+      ],
+      "raw_darts": [
+        {
+          "bed": "T17",
+          "dist_mm": 103.31,
+          "points": 51,
+          "tip": [
+            448.324,
+            576.85
+          ],
+          "wire_mm": 4.09
+        }
+      ],
+      "source_folder": "d1_02_10_2020",
+      "source_image": "IMG_2079.JPG",
+      "source_row_index": 982,
+      "source_sha256": "9a6d5e2d9cffd6a1ce57b284619940b6c92dfccd374215b0a6979e151d784b24",
+      "window_size": 500
+    },
+    {
+      "asset_bytes": 528205,
+      "asset_sha256": "9d8aa2202f491af384f78f6b4ddad0248775efb5626e4875750d30bac4e1bb9a",
+      "crop_x0": 0,
+      "crop_y0": 170,
+      "d4_group": 3,
+      "filename": "19.png",
+      "mirrored": false,
+      "raw_bull_px": [
+        393.786,
+        396.657
+      ],
+      "raw_cal_px": [
+        [
+          352.716,
+          112.743
+        ],
+        [
+          437.537,
+          699.111
+        ],
+        [
+          124.597,
+          459.401
+        ],
+        [
+          685.15,
+          328.745
+        ]
+      ],
+      "raw_darts": [
+        {
+          "bed": "T8",
+          "dist_mm": 102.399,
+          "points": 24,
+          "tip": [
+            231.017,
+            446.757
+          ],
+          "wire_mm": 4.999
+        }
+      ],
+      "source_folder": "d2_02_16_2021",
+      "source_image": "DSC_0052.JPG",
+      "source_row_index": 15311,
+      "source_sha256": "5b6d9480f782a4ab0de011482d4e877ff3f07f68d5f43364001c6f85f29811a3",
+      "window_size": 500
+    },
+    {
+      "asset_bytes": 569763,
+      "asset_sha256": "3cdd2f0ae13f5af3a130ec6aa8e8ec9b3a841c671acc30584599a6b15cdb1010",
+      "crop_x0": 300,
+      "crop_y0": 140,
+      "d4_group": 1,
+      "filename": "20.png",
+      "mirrored": false,
+      "raw_bull_px": [
+        401.514,
+        397.732
+      ],
+      "raw_cal_px": [
+        [
+          349.0,
+          110.049
+        ],
+        [
+          455.429,
+          693.087
+        ],
+        [
+          102.571,
+          449.44
+        ],
+        [
+          693.286,
+          347.265
+        ]
+      ],
+      "raw_darts": [
+        {
+          "bed": "S13",
+          "dist_mm": 121.741,
+          "points": 13,
+          "tip": [
+            599.0,
+            320.829
+          ],
+          "wire_mm": 13.631
+        },
+        {
+          "bed": "T10",
+          "dist_mm": 102.123,
+          "points": 30,
+          "tip": [
+            575.429,
+            443.009
+          ],
+          "wire_mm": 4.723
+        },
+        {
+          "bed": "S10",
+          "dist_mm": 138.121,
+          "points": 10,
+          "tip": [
+            634.0,
+            468.017
+          ],
+          "wire_mm": 21.59
+        }
+      ],
+      "source_folder": "d2_02_23_2021_3",
+      "source_image": "DSC_0009.JPG",
+      "source_row_index": 15499,
+      "source_sha256": "0879f1b3ee5878f2868a851363c767d67cb6e8c17e36435e9616139f2502f416",
+      "window_size": 500
+    },
+    {
+      "asset_bytes": 393578,
+      "asset_sha256": "e53d006ee80b7e7ce97b11a1248ecbefc582779436b9b2aa44dc80f8e70bdd9d",
+      "crop_x0": 300,
+      "crop_y0": 140,
+      "d4_group": 7,
+      "filename": "21.png",
+      "mirrored": true,
+      "raw_bull_px": [
+        400.421,
+        399.605
+      ],
+      "raw_cal_px": [
+        [
+          357.786,
+          101.865
+        ],
+        [
+          443.243,
+          698.65
+        ],
+        [
+          101.931,
+          443.473
+        ],
+        [
+          697.04,
+          356.013
+        ]
+      ],
+      "raw_darts": [
+        {
+          "bed": "S6",
+          "dist_mm": 151.664,
+          "points": 6,
+          "tip": [
+            665.122,
+            438.328
+          ],
+          "wire_mm": 3.626
+        },
+        {
+          "bed": "T10",
+          "dist_mm": 102.569,
+          "points": 30,
+          "tip": [
+            567.825,
+            468.682
+          ],
+          "wire_mm": 4.831
+        },
+        {
+          "bed": "S6",
+          "dist_mm": 132.504,
+          "points": 6,
+          "tip": [
+            633.719,
+            414.662
+          ],
+          "wire_mm": 13.81
+        }
+      ],
+      "source_folder": "d1_03_23_2020",
+      "source_image": "IMG_4748.JPG",
+      "source_row_index": 12668,
+      "source_sha256": "30c8d1b25c07284c1ca49197d52e2ff40409128c5f771740077d916a071c245a",
+      "window_size": 500
+    },
+    {
+      "asset_bytes": 446371,
+      "asset_sha256": "2e6500e4fdd6fb8283231cbd924722f21abb9142d9d0fbca7a929623e780457a",
+      "crop_x0": 140,
+      "crop_y0": 300,
+      "d4_group": 5,
+      "filename": "22.png",
+      "mirrored": true,
+      "raw_bull_px": [
+        400.0,
+        400.0
+      ],
+      "raw_cal_px": [
+        [
+          352.412,
+          102.314
+        ],
+        [
+          447.588,
+          697.686
+        ],
+        [
+          102.122,
+          447.558
+        ],
+        [
+          697.878,
+          352.442
+        ]
+      ],
+      "raw_darts": [
+        {
+          "bed": "S19",
+          "dist_mm": 133.497,
+          "points": 19,
+          "tip": [
+            349.839,
+            631.362
+          ],
+          "wire_mm": 7.689
+        },
+        {
+          "bed": "S19",
+          "dist_mm": 81.844,
+          "points": 19,
+          "tip": [
+            361.158,
+            539.846
+          ],
+          "wire_mm": 9.392
+        },
+        {
+          "bed": "T19",
+          "dist_mm": 103.402,
+          "points": 57,
+          "tip": [
+            364.759,
+            579.949
+          ],
+          "wire_mm": 3.88
+        }
+      ],
+      "source_folder": "d1_02_26_2020_2",
+      "source_image": "IMG_8646.JPG",
+      "source_row_index": 7290,
+      "source_sha256": "83f489fd9ca05279790f759957fdde975fd0d43d6e84494c8656c41c0be11e24",
+      "window_size": 500
+    },
+    {
+      "asset_bytes": 560433,
+      "asset_sha256": "aef047bf25a01fdba292f4ef5c1ed1a8e3209fe0bc116cbdd40a7756020f5b39",
+      "crop_x0": 0,
+      "crop_y0": 140,
+      "d4_group": 6,
+      "filename": "23.png",
+      "mirrored": true,
+      "raw_bull_px": [
+        404.393,
+        395.747
+      ],
+      "raw_cal_px": [
+        [
+          345.123,
+          112.755
+        ],
+        [
+          466.881,
+          694.105
+        ],
+        [
+          112.755,
+          418.864
+        ],
+        [
+          675.241,
+          374.277
+        ]
+      ],
+      "raw_darts": [],
+      "source_folder": "d2_03_03_2020",
+      "source_image": "DSC_0003.JPG",
+      "source_row_index": 15542,
+      "source_sha256": "ae5a2918af0a711b0831a5b1d150e3325f36a94960c3e36603e8d7e9168cb1c5",
+      "window_size": 500
+    },
+    {
+      "asset_bytes": 550625,
+      "asset_sha256": "5b8d0c12bf009ebfe39a05a3c2353fa3bb055acf1f9a18269c2f33f042ccdeae",
+      "crop_x0": 140,
+      "crop_y0": 0,
+      "d4_group": 0,
+      "filename": "24.png",
+      "mirrored": false,
+      "raw_bull_px": [
+        395.529,
+        397.537
+      ],
+      "raw_cal_px": [
+        [
+          349.527,
+          113.524
+        ],
+        [
+          443.629,
+          694.502
+        ],
+        [
+          112.977,
+          458.83
+        ],
+        [
+          693.992,
+          332.793
+        ]
+      ],
+      "raw_darts": [
+        {
+          "bed": "S20",
+          "dist_mm": 52.137,
+          "points": 20,
+          "tip": [
+            398.736,
+            306.895
+          ],
+          "wire_mm": 6.128
+        },
+        {
+          "bed": "OUT",
+          "dist_mm": 196.512,
+          "points": 0,
+          "tip": [
+            496.292,
+            67.771
+          ],
+          "wire_mm": 26.512
+        },
+        {
+          "bed": "OUT",
+          "dist_mm": 190.45,
+          "points": 0,
+          "tip": [
+            422.909,
+            70.36
+          ],
+          "wire_mm": 20.45
+        }
+      ],
+      "source_folder": "d2_04_05_2020",
+      "source_image": "DSC_0505.JPG",
+      "source_row_index": 16043,
+      "source_sha256": "f51dc0b8e4cfa7febd6a97d4677bdef5e1b3da4e06ec6cb2f918664efb2f8960",
+      "window_size": 500
+    },
+    {
+      "asset_bytes": 446120,
+      "asset_sha256": "57b5b5d081305e7528ced9696fc9d964a254215c4782bfb22e7ac6df328bb531",
+      "crop_x0": 160,
+      "crop_y0": 0,
+      "d4_group": 5,
+      "filename": "25.png",
+      "mirrored": true,
+      "raw_bull_px": [
+        400.0,
+        400.0
+      ],
+      "raw_cal_px": [
+        [
+          350.773,
+          102.412
+        ],
+        [
+          449.227,
+          697.588
+        ],
+        [
+          102.412,
+          449.227
+        ],
+        [
+          697.588,
+          350.773
+        ]
+      ],
+      "raw_darts": [
+        {
+          "bed": "T13",
+          "dist_mm": 101.462,
+          "points": 39,
+          "tip": [
+            562.523,
+            322.573
+          ],
+          "wire_mm": 3.398
+        },
+        {
+          "bed": "S1",
+          "dist_mm": 148.932,
+          "points": 1,
+          "tip": [
+            492.27,
+            152.381
+          ],
+          "wire_mm": 11.068
+        },
+        {
+          "bed": "S6",
+          "dist_mm": 69.014,
+          "points": 6,
+          "tip": [
+            522.449,
+            400.742
+          ],
+          "wire_mm": 9.915
+        }
+      ],
+      "source_folder": "d1_02_16_2020",
+      "source_image": "IMG_2790.JPG",
+      "source_row_index": 1689,
+      "source_sha256": "d71b049df88955baad56b0d85e1ddc1ccd0c1f7a15556c985d626cf041f92567",
+      "window_size": 500
+    },
+    {
+      "asset_bytes": 559114,
+      "asset_sha256": "4e0b02e5a7e8c07d44e7084adf682c883fcb2e80782c48f5402925bc240f2ff9",
+      "crop_x0": 300,
+      "crop_y0": 130,
+      "d4_group": 7,
+      "filename": "26.png",
+      "mirrored": true,
+      "raw_bull_px": [
+        396.254,
+        398.61
+      ],
+      "raw_cal_px": [
+        [
+          339.389,
+          109.029
+        ],
+        [
+          454.73,
+          696.391
+        ],
+        [
+          117.753,
+          465.668
+        ],
+        [
+          687.674,
+          328.441
+        ]
+      ],
+      "raw_darts": [
+        {
+          "bed": "T15",
+          "dist_mm": 102.02,
+          "points": 45,
+          "tip": [
+            554.24,
+            476.978
+          ],
+          "wire_mm": 4.226
+        },
+        {
+          "bed": "S10",
+          "dist_mm": 89.176,
+          "points": 10,
+          "tip": [
+            543.686,
+            442.294
+          ],
+          "wire_mm": 8.224
+        },
+        {
+          "bed": "S10",
+          "dist_mm": 151.877,
+          "points": 10,
+          "tip": [
+            657.52,
+            441.54
+          ],
+          "wire_mm": 8.123
+        }
+      ],
+      "source_folder": "d2_02_03_2021_2",
+      "source_image": "DSC_0050.JPG",
+      "source_row_index": 15068,
+      "source_sha256": "66f65d89e8dbb8355edad31571a8466f15a05b63a0a87babb848dd2792e9e618",
+      "window_size": 500
+    },
+    {
+      "asset_bytes": 384065,
+      "asset_sha256": "7a220dd523ff1ddd2ee4c1255ba98fc5d5e41b1ac42b54c6c0c77c3652147f7e",
+      "crop_x0": 280,
+      "crop_y0": 140,
+      "d4_group": 4,
+      "filename": "27.png",
+      "mirrored": true,
+      "raw_bull_px": [
+        400.243,
+        399.921
+      ],
+      "raw_cal_px": [
+        [
+          354.249,
+          102.682
+        ],
+        [
+          446.262,
+          697.318
+        ],
+        [
+          101.725,
+          446.999
+        ],
+        [
+          697.764,
+          353.001
+        ]
+      ],
+      "raw_darts": [
+        {
+          "bed": "T18",
+          "dist_mm": 101.632,
+          "points": 54,
+          "tip": [
+            494.313,
+            246.232
+          ],
+          "wire_mm": 4.232
+        },
+        {
+          "bed": "S1",
+          "dist_mm": 64.3,
+          "points": 1,
+          "tip": [
+            444.217,
+            294.764
+          ],
+          "wire_mm": 5.086
+        },
+        {
+          "bed": "S4",
+          "dist_mm": 147.115,
+          "points": 4,
+          "tip": [
+            598.083,
+            229.885
+          ],
+          "wire_mm": 10.688
+        }
+      ],
+      "source_folder": "d1_03_17_2020",
+      "source_image": "IMG_2749.JPG",
+      "source_row_index": 10695,
+      "source_sha256": "ac211b5da70aba70b906be2cd118a3775ad0cf6c5a6c76da92831fae46c1e388",
+      "window_size": 500
+    },
+    {
+      "asset_bytes": 459300,
+      "asset_sha256": "a892c6fb934760c2f8307bdbe529fb55ce9c1f1ca78eb5ce5d541b74c48510a8",
+      "crop_x0": 140,
+      "crop_y0": 0,
+      "d4_group": 6,
+      "filename": "28.png",
+      "mirrored": true,
+      "raw_bull_px": [
+        400.128,
+        399.417
+      ],
+      "raw_cal_px": [
+        [
+          353.476,
+          102.404
+        ],
+        [
+          447.044,
+          698.116
+        ],
+        [
+          102.404,
+          447.563
+        ],
+        [
+          697.076,
+          351.397
+        ]
+      ],
+      "raw_darts": [
+        {
+          "bed": "S5",
+          "dist_mm": 121.92,
+          "points": 5,
+          "tip": [
+            316.569,
+            200.65
+          ],
+          "wire_mm": 8.773
+        },
+        {
+          "bed": "S1",
+          "dist_mm": 136.045,
+          "points": 1,
+          "tip": [
+            461.598,
+            166.342
+          ],
+          "wire_mm": 13.665
+        },
+        {
+          "bed": "S5",
+          "dist_mm": 84.692,
+          "points": 5,
+          "tip": [
+            362.833,
+            254.191
+          ],
+          "wire_mm": 8.087
+        }
+      ],
+      "source_folder": "d1_03_21_2020",
+      "source_image": "IMG_3854.JPG",
+      "source_row_index": 11777,
+      "source_sha256": "55c0ea62f7bad84aec059f7de25c7d7e6870bf67fc559ad4468371859258daf8",
+      "window_size": 500
+    }
+  ]
+}

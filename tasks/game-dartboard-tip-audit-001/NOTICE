@@ -1,0 +1,21 @@
+Third-Party Data Attribution
+============================
+
+Task: vle/game-dartboard-tip-audit-001
+Domain: D08 Games & Magic
+Modality: multi_image
+
+Source Dataset
+--------------
+Title: DeepDarts Dataset
+Authors: William McNally, Pascale Walters, Kanav Vats, Alexander Wong, and John McPhee (University of Waterloo)
+Dataset DOI: 10.21227/be3t-1m42 (https://ieee-dataport.org/open-access/deepdarts-dataset)
+Associated Publication: "DeepDarts: Modeling Keypoints as Objects for Automatic Scorekeeping in Darts using a Single Camera", IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW), 2021, DOI: 10.1109/CVPRW53098.2021.00574
+Official Annotation Repository: https://github.com/wmcnally/deep-darts (dataset/labels.pkl)
+Public Image Mirror: https://huggingface.co/datasets/bhabha-kapil/Dartboard-Detection-Dataset
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+License URL: https://creativecommons.org/licenses/by/4.0/
+
+Modifications for Benchmark Evaluation
+--------------------------------------
+Twenty-eight photographs from twenty-eight distinct physical capture sessions were cropped to native-resolution 500x500 sub-windows without resampling, independently transformed by exact dihedral (D4) rotations/reflections, and re-encoded as metadata-free lossless PNG images under randomized filenames (01.png through 28.png). Calibration wire-intersection keypoints, projective bullseye centers, and steel-tip sisal entry coordinates were mapped by the exact discrete window transform. Zero faces or personal identifiers appear in any image.
