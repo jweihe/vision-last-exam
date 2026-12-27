@@ -1,0 +1,45 @@
+{
+  "task_id": "forensics-photometric-toolmark-001",
+  "version": "0.2.0",
+  "evaluated_at_utc": "2026-12-25T20:37:48Z",
+  "evaluator_harness": "sterile airgapped workspace (/tmp/vle_blind_forensics_v2/workspace containing only inspection_reel.mp4 + instruction.md)",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "high",
+  "provider": "codex",
+  "reward": 0,
+  "correct_assignments": 61,
+  "total_questions": 64,
+  "missed_questions": {
+    "Q02": {
+      "gt": "A",
+      "pred": "OUT"
+    },
+    "Q16": {
+      "gt": "OUT",
+      "pred": "A"
+    },
+    "Q17": {
+      "gt": "A",
+      "pred": "OUT"
+    }
+  },
+  "failure_mode_summary": "The blind gpt-6.3-astra (high) agent implemented multi-exposure factor recovery, orientation alignment, 1D/2D striation correlation across scale/reversal, and visual contact-sheet verification, achieving 61/64 correct labels. However, because it projected uncalibrated factors along maximal 1D variance without enforcing curl-free surface integrability (d_y p = d_x q) and Helmholtz scalar-potential projection under non-uniform surface contamination, specular glints, and hard cast shadows, residual GBR/albedo cross-talk inverted three open-set boundary decisions on consecutively rifled barrel A versus withheld barrels (Q02, Q16, Q17), scoring binary reward = 0.",
+  "xhigh_airgapped_trial": {
+    "evaluated_at_utc": "2026-12-27T10:21:23Z",
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "xhigh",
+    "web_search": 0,
+    "submitted_answer_file": "authoring/blind_astra_xhigh_answer.json",
+    "verifier_report_file": "authoring/blind_astra_xhigh_report.json",
+    "reward": 0,
+    "correct_assignments": 63,
+    "total_questions": 64,
+    "missed_questions": {
+      "Q16": {
+        "gt": "OUT",
+        "pred": "A"
+      }
+    },
+    "failure_mode_summary": "Under strictly airgapped execution (web_search = 0), gpt-6.3-astra (xhigh) executed 124 analyses and 60 visual contact-sheet checks (view_image), recovering Q02 -> A and Q17 -> A and reaching 63/64 exact attributions. However, its scoring pipeline maximized unsigned correlation |corr| across +/-1 contrast polarities, 5 spatial frequency bands, and 8 feature projections (np.max(ag, axis=0)) on arcsinh-warped slopes without fixing the generalized bas-relief (GBR) outward-convexity gauge on a single curl-free Helmholtz scalar potential. Allowing arbitrary polarity flips and maximizing over multiple filter banks inflated the extreme-value impostor score between withheld consecutive Barrel 02 (Q16) and gallery view A1 (Barrel 06, Land 1, reversed scale -0.93), misclassifying Q16 as 'A' instead of 'OUT' (10 predicted OUT vs 11 true OUT) and scoring binary reward = 0."
+  }
+}

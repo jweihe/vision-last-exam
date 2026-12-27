@@ -1,0 +1,57 @@
+{
+  "task_id": "forensics-photometric-toolmark-001",
+  "version": "0.2.0",
+  "evaluated_at_utc": "2026-12-27T10:21:23Z",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "xhigh",
+  "provider": "codex",
+  "airgapped_execution": {
+    "web_search": 0,
+    "cli_flags": [
+      "--model",
+      "gpt-6.3-astra",
+      "--effort",
+      "xhigh",
+      "--web-search",
+      "disabled",
+      "--no-read-memories",
+      "--no-subagents",
+      "--sandbox",
+      "workspace-write"
+    ],
+    "workspace_files_exposed": [
+      "inspection_reel.mp4",
+      "instruction.md"
+    ],
+    "inspection_reel_mp4_sha256": "17142a11f7667059c00fe9082652297a3841398bc16ed4500b11622d0460a302",
+    "submitted_answer_sha256": "c966a570d17e16f7900d16e7901dc0770f45d24a777493d3c133c53eb0c4b43f",
+    "duration_seconds": 2143,
+    "tool_calls": {
+      "exec": 124,
+      "view_image": 60,
+      "web_search": 0
+    },
+    "verified_zero_web_events": true,
+    "verified_zero_host_leakage": true
+  },
+  "verifier_reward_txt": 0,
+  "verifier_report_json": {
+    "pass": false,
+    "reward": 0,
+    "correct": 63,
+    "total": 64
+  },
+  "agent_final_summary": "Created and validated [answer.json](./answer.json) with all 64 assignments, including 10 classified as `OUT`. The file meets the required JSON schema. Exact label accuracy remains unverified without ground truth.",
+  "missed_questions": {
+    "Q16": {
+      "gt": "OUT",
+      "true_nist_provenance": "NIST Barrel 02 (withheld consecutive barrel), Bullet H, Land 4",
+      "xhigh_pred": "A",
+      "xhigh_matched_gallery_view": "A1 (NIST Barrel 06, Bullet 1, Land 1) at reversed scale -0.92..0.93",
+      "integrable_reference_solver_score_A": 0.083729,
+      "integrable_reference_solver_cutoff_OUT": 0.162045,
+      "integrable_reference_solver_OUT_minus_A": 0.078316
+    }
+  },
+  "visual_and_physical_error_attribution": "Under strictly airgapped execution (web_search = 0), gpt-6.3-astra (xhigh) executed 124 analyses and 60 visual contact-sheet checks (view_image), recovering Q02 -> A and Q17 -> A and reaching 63/64 exact attributions. However, its scoring pipeline maximized unsigned correlation |corr| across +/-1 contrast polarities, 5 spatial frequency bands, and 8 feature projections (np.max(ag, axis=0)) on arcsinh-warped slopes without fixing the generalized bas-relief (GBR) outward-convexity gauge on a single curl-free Helmholtz scalar potential. Allowing arbitrary polarity flips and maximizing over multiple filter banks inflated the extreme-value impostor score between withheld consecutive Barrel 02 (Q16) and gallery view A1 (Barrel 06, Land 1, reversed scale -0.93), misclassifying Q16 as 'A' instead of 'OUT' (10 predicted OUT vs 11 true OUT) and scoring binary reward = 0."
+}
