@@ -1,0 +1,135 @@
+{
+  "task_id": "sport-airhockey-blackout-001",
+  "version": "0.2.0",
+  "evaluated_at_utc": "2026-12-27T10:07:36Z",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "xhigh",
+  "provider": "codex",
+  "airgapped_execution": {
+    "web_search": 0,
+    "cli_flags": [
+      "--model",
+      "gpt-6.3-astra",
+      "--effort",
+      "xhigh",
+      "--web-search",
+      "disabled",
+      "--no-read-memories",
+      "--no-subagents",
+      "--sandbox",
+      "workspace-write"
+    ],
+    "workspace_files_exposed": [
+      "input.mp4",
+      "instruction.md"
+    ],
+    "input_mp4_sha256": "ed084e6aafc5c13c424620d142357e762114a1191abf8c32e369c8caa5531a6a",
+    "submitted_answer_sha256": "c12f5938f1b7868236ceb7c4f14ecd7523b83dd1c646f2463eb1287b987127a6",
+    "duration_seconds": 1316,
+    "tool_calls": {
+      "exec": 146,
+      "view_image": 12,
+      "web_search": 0
+    },
+    "verified_zero_web_events": true,
+    "verified_zero_host_leakage": true
+  },
+  "verifier_reward_txt": 0,
+  "verifier_report_json": {
+    "reward": 0,
+    "valid": true,
+    "pairs_correct": 29,
+    "gaps_correct": 30,
+    "ticks_within_one": 31,
+    "ticks_exact": 25,
+    "columns_within_eleven": 30,
+    "max_tick_error": 7,
+    "max_column_error": 46
+  },
+  "agent_final_summary": "Created and validated [answer.json](./answer.json) with all 32 returns. The least certain matches are A24\u2192B27 and A28\u2192B18, which I selected using the rebound velocities.",
+  "direct_vs_left_banked_breakdown": {
+    "direct_returns_exact_pass": "28/28 (all 28 direct non-banked returns matched exact B pairing, exact gap, tick within +-1, and column within +-11 px)",
+    "left_side_banked_returns_one_based": [
+      2,
+      13,
+      24,
+      28
+    ],
+    "left_side_banked_returns_exact_pass": "1/4 (only A28 passed; A02, A13, and A24 suffered a three-way pairing/duration cascade)",
+    "left_banked_details": {
+      "A02": {
+        "gt": [
+          27,
+          21,
+          16,
+          64
+        ],
+        "xhigh_pred": [
+          37,
+          25,
+          23,
+          110
+        ],
+        "pair_match": false,
+        "gap_match": false,
+        "tick_error": 7,
+        "column_error_px": 46
+      },
+      "A13": {
+        "gt": [
+          10,
+          25,
+          12,
+          41
+        ],
+        "xhigh_pred": [
+          21,
+          17,
+          12,
+          40
+        ],
+        "pair_match": false,
+        "gap_match": false,
+        "tick_error": 0,
+        "column_error_px": -1
+      },
+      "A24": {
+        "gt": [
+          21,
+          21,
+          16,
+          47
+        ],
+        "xhigh_pred": [
+          27,
+          21,
+          17,
+          61
+        ],
+        "pair_match": false,
+        "gap_match": true,
+        "tick_error": 1,
+        "column_error_px": 14
+      },
+      "A28": {
+        "gt": [
+          18,
+          21,
+          17,
+          53
+        ],
+        "xhigh_pred": [
+          18,
+          21,
+          17,
+          51
+        ],
+        "pair_match": true,
+        "gap_match": true,
+        "tick_error": 0,
+        "column_error_px": -2
+      }
+    }
+  },
+  "visual_and_physical_error_attribution": "Under strictly airgapped execution (web_search = 0), gpt-6.3-astra (xhigh) inspected event-polarity contact sheets visually (12 view_image calls) and fitted perspective kinematics across 146 shell executions, solving 28/28 direct returns cleanly. However, without calibration trajectories, its rebound model failed to jointly decouple the extra side-rail transit delay (+1.09 ticks) from the attenuated lateral transfer (0.508) across the four unobserved left-cushion + lower-end double-bank returns (A02, A13, A24, A28). This mis-scored the space-time feasibility matrix on three of the four banked approaches: A13 was paired with B21 at gap=17 (instead of true B10 at gap=25), displacing A24 onto B27 (dx = +14 px > 11 px) and pushing A02 onto unmatched distractor departure B37 at gap=25 (tick error +7, column error +46 px), leaving true departure B10 unused and yielding reward = 0 (29/32 pairs, 30/32 gaps, 31/32 ticks +-1, 30/32 columns +-11)."
+}
