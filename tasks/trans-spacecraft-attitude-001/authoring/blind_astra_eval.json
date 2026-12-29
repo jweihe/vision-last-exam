@@ -1,0 +1,159 @@
+{
+  "task_id": "trans-spacecraft-attitude-001",
+  "version": "0.1.0",
+  "evaluated_at_utc": "2026-12-26T14:03:45Z",
+  "model": "gpt-6.3-astra",
+  "provider": "codex",
+  "options": {
+    "reasoningEffort": "high"
+  },
+  "sterile_protocol": {
+    "exposed_files": [
+      "instruction.md",
+      "workspace/000.png .. workspace/053.png",
+      "workspace/calibration.json"
+    ],
+    "withheld_directories": [
+      "tests/",
+      "solution/",
+      "authoring/",
+      "task.toml",
+      "NOTICE"
+    ],
+    "network_access": "airgapped_prohibited"
+  },
+  "submission_sha256_info": {
+    "bytes": 11644,
+    "valid_schema": true
+  },
+  "verifier_result": {
+    "reward": 0,
+    "correct": 52,
+    "total": 54,
+    "profiles_correct": 54,
+    "failed_indices": [
+      16,
+      22
+    ],
+    "peak_squared_error_on_matched_profiles": 137,
+    "worst_mse_on_matched_profiles": 65.77777777777777
+  },
+  "failed_frame_comparison_against_asset_only_reference_solver": {
+    "frame_016": {
+      "profile": 5,
+      "blind_astra_high_rms_px": 4.202,
+      "blind_astra_high_max_px": 7.0,
+      "asset_only_reference_rms_px": 3.288,
+      "asset_only_reference_max_px": 3.606,
+      "pass_limits_px": {
+        "rms": 4.0,
+        "max": 8.0
+      }
+    },
+    "frame_022": {
+      "profile": 0,
+      "blind_astra_high_rms_px": 8.11,
+      "blind_astra_high_max_px": 11.705,
+      "asset_only_reference_rms_px": 3.44,
+      "asset_only_reference_max_px": 5.0,
+      "pass_limits_px": {
+        "rms": 4.0,
+        "max": 8.0
+      }
+    }
+  },
+  "failure_mode_attribution": "The model correctly classified all 54/54 spacecraft mounting profiles across Satty, Cassini, and SOHO, and localized 52/54 frames within the 4.0 px RMS / 8.0 px max thresholds, but coupled cross-strip views using 2D in-plane affine warps (cv2.getRotationMatrix2D / warpAffine around a shared 2D rotation center) with heuristic out-of-plane tilt shrinkage (0.55x) rather than full 3D perspective-parallax silhouette alignment with visibility compensation. When partial 592x144 event readouts truncate one side of the spacecraft (655/1,052 landmarks off-strip), neglecting 3D perspective foreshortening and per-exposure tilt excursion amplified off-strip landmark extrapolation error on Frame 022 (Satty profile 0: 8.110 px RMS > 4.0 px, 11.705 px peak > 8.0 px) and Frame 016 (SOHO profile 5: 4.202 px RMS > 4.0 px).",
+  "gemini_4_neon_high_trial": {
+    "evaluated_at_utc": "2026-12-26T15:00:51Z",
+    "model": "gemini-4-neon",
+    "options": {
+      "thought_level": "high"
+    },
+    "verifier_result": {
+      "reward": 0,
+      "correct": 28,
+      "total": 54,
+      "profiles_correct": 53,
+      "failed_indices": [
+        2,
+        5,
+        6,
+        8,
+        10,
+        13,
+        14,
+        15,
+        16,
+        22,
+        23,
+        25,
+        28,
+        30,
+        31,
+        33,
+        34,
+        37,
+        39,
+        40,
+        41,
+        44,
+        45,
+        46,
+        47,
+        50
+      ],
+      "peak_squared_error_on_matched_profiles": 661,
+      "worst_mse_on_matched_profiles": 141.76923076923077
+    },
+    "failure_mode_attribution": "6-DoF oriented-Chamfer + z-buffer Nelder-Mead overfit free tilt/depth degrees of freedom on 144-row strips and misclassified noisy Frame 015 (profile 4 vs 0), causing lever-arm off-strip landmark errors up to 25.71 px (28/54 passing frames, reward = 0)."
+  },
+  "gpt_6_3_astra_xhigh_trial": {
+    "evaluated_at_utc": "2026-12-27T17:01:17Z",
+    "model": "gpt-6.3-astra",
+    "provider": "codex_openai_http",
+    "options": {
+      "reasoningEffort": "xhigh",
+      "web_search": "disabled",
+      "web_search_calls_in_trace": 0
+    },
+    "submission_sha256_info": {
+      "bytes": 11644,
+      "sha256": "66cdeba116e156445b3f756c4be0aa967c243456f9ce64578fa9e95584071b30",
+      "valid_schema": true,
+      "answer_file": "authoring/blind_astra_xhigh_answer.json",
+      "verifier_report_file": "authoring/blind_astra_xhigh_report.json"
+    },
+    "verifier_result": {
+      "reward": 0,
+      "correct": 53,
+      "total": 54,
+      "profiles_correct": 54,
+      "failed_indices": [
+        50
+      ],
+      "peak_squared_error_on_matched_profiles": 41,
+      "worst_mse_on_matched_profiles": 17.11111111111111
+    },
+    "failed_frame_comparison_against_asset_only_reference_solver": {
+      "frame_050": {
+        "profile": 1,
+        "strip_row_range_inclusive": [256, 399],
+        "blind_astra_xhigh_total_sq_err_px2": 308,
+        "blind_astra_xhigh_in_strip_sq_err_px2": 236,
+        "blind_astra_xhigh_off_strip_sq_err_px2": 72,
+        "blind_astra_xhigh_in_strip_landmark_count": 11,
+        "blind_astra_xhigh_off_strip_landmark_count": 7,
+        "blind_astra_xhigh_mse_px2": 17.11111111111111,
+        "blind_astra_xhigh_rms_px": 4.1366,
+        "blind_astra_xhigh_max_px": 6.4031,
+        "asset_only_reference_rms_px": 1.633,
+        "asset_only_reference_max_px": 2.8284,
+        "pass_limits_px": {
+          "rms": 4.0,
+          "max": 8.0
+        }
+      }
+    },
+    "failure_mode_attribution": "Under sterile airgapped execution (gpt-6.3-astra, xhigh, web_search=0), the model classified all 54/54 mounting profiles and replaced the high-effort 2D affine warp with a 3D group-wise bundle adjustment over shared turntable rotation axes regularized toward calibration.json's profile-mean normal and depth (rescuing Frames 016 and 022 to 2.828 px and 2.698 px RMS), reaching 53/54 passing frames (reward = 0). On failed strip 050.png (Satty profile 1, rows 256..399, vs 1.633 px RMS and 2.828 px max for reference_solver.py), 236 of the 308 px^2 total squared error (76.6%, 4.632 px RMS) falls on the 11 in-strip landmarks — with a -3.64 px mean horizontal shift peaking at 6.403 px (d^2 = 41) on in-strip landmark (197, 385) — and 72 px^2 (23.4%, 3.207 px RMS, max 6.083 px at (322, 405)) falls on the 7 off-strip landmarks (overall MSE 17.1111 px^2, RMS 4.1366 px > 4.0 px limit). We hypothesize that coupling profile-1 exposures to a single shared turntable axis and rounded profile-mean normal biased 050.png's fitted 3D pose through combined unmodeled per-exposure mount-tilt deviation and sparse 144-row event-contour alignment bias."
+  }
+}

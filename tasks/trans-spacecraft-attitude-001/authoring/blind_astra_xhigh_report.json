@@ -1,0 +1,11 @@
+{
+  "reward": 0,
+  "correct": 53,
+  "total": 54,
+  "profiles_correct": 54,
+  "failed_indices": [
+    50
+  ],
+  "peak_squared_error_on_matched_profiles": 41,
+  "worst_mse_on_matched_profiles": 17.11111111111111
+}
