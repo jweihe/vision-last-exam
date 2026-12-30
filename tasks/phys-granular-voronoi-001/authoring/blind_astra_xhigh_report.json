@@ -1,0 +1,9 @@
+{
+  "reward": 0,
+  "correct": {
+    "ordered_clips": 12,
+    "gap_frames": 10,
+    "terminal_positions": 35,
+    "neighbor_changes": 36
+  }
+}

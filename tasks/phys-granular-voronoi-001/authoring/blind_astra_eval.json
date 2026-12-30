@@ -1,0 +1,121 @@
+{
+  "task_id": "phys-granular-voronoi-001",
+  "version": "0.4.0",
+  "v0_2_0_high_airgapped_trial": {
+    "version": "0.2.0",
+    "evaluated_at_utc": "2026-12-25T19:58:28Z",
+    "evaluator_harness": "sterile airgapped workspace (/tmp/vle_blind_phys_v2/workspace containing only clip_01.mp4..clip_14.mp4 and queries.json + instruction.md)",
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "high",
+    "provider": "codex",
+    "web_search": 0,
+    "reward": 0,
+    "section_scores": {
+      "ordered_clips": "12/12",
+      "gap_frames_within_pm1": "7/11",
+      "terminal_positions": "35/35",
+      "neighbor_changes": "36/36"
+    },
+    "missed_seams_one_based": {
+      "seam_02_clip_01_to_clip_11": {
+        "gt": 11,
+        "pred": 13,
+        "best_competing_outside_pm1_template_gaussian": [13, 13],
+        "nominal_outside_pm1_margin_template_gaussian": [0.044432, 0.041319]
+      },
+      "seam_04_clip_08_to_clip_05": {
+        "gt": 11,
+        "pred": 13,
+        "best_competing_outside_pm1_template_gaussian": [9, 9],
+        "nominal_outside_pm1_margin_template_gaussian": [0.03689, 0.040908]
+      },
+      "seam_07_clip_06_to_clip_14": {
+        "gt": 12,
+        "pred": 14,
+        "best_competing_outside_pm1_template_gaussian": [14, 10],
+        "nominal_outside_pm1_margin_template_gaussian": [0.078415, 0.080668]
+      },
+      "seam_10_clip_02_to_clip_04": {
+        "gt": 13,
+        "pred": 15,
+        "best_competing_outside_pm1_template_gaussian": [15, 15],
+        "nominal_outside_pm1_margin_template_gaussian": [0.041335, 0.042719]
+      }
+    },
+    "failure_mode_summary": "The blind gpt-6.3-astra (high) agent excluded both later-cycle distractor clips, ordered all 12 main-interval clips, bridged all 35 grain identities across the 11 blackouts and D4 camera transforms, and recovered all 36 Delaunay opposite-angle gain/loss histories, but estimated blackout durations from a global 1D sinusoidal cyclic-shear phase fit rather than subpixel 2D non-affine velocity-bridged constellation alignment, missing 4 of 11 blackout gap counts (Seams 2, 4, 7, 10) by +2 frames and scoring binary reward = 0."
+  },
+  "v0_3_0_xhigh_airgapped_trial": {
+    "version": "0.3.0",
+    "evaluated_at_utc": "2026-12-29T00:23:30Z",
+    "archived_git_commit": "a4b1f244a2b514ab6394d03e7faecb986d56f053",
+    "evaluator_harness": "sterile offline workspace (/tmp/vle_xhigh_phys_28_clean/workspace containing only clip_01.mp4..clip_14.mp4 and queries.json; codex exec --ephemeral --no-subagents -s workspace-write -m gpt-6.3-astra -c model_reasoning_effort=\"xhigh\" -c web_search=\"disabled\")",
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "xhigh",
+    "provider": "codex",
+    "web_search": 0,
+    "external_path_accesses": 0,
+    "shell_commands_executed": 112,
+    "wall_time_sec": 1859,
+    "archived_submitted_answer_sha256": "b4fe38696205498775c315293fe8614346c346d13e6c0c86b544c7d74ca7a",
+    "reward": 0,
+    "section_scores": {
+      "ordered_clips": "12/12",
+      "gap_frames_within_pm1": "10/11",
+      "terminal_positions": "35/35",
+      "neighbor_changes": "36/36"
+    },
+    "ground_truth_gaps": [8, 10, 6, 6, 6, 10, 6, 6, 6, 6, 6],
+    "predicted_gaps": [6, 10, 6, 6, 6, 10, 6, 6, 6, 7, 6],
+    "missed_seams_one_based": {
+      "seam_01_clip_09_to_clip_01": {
+        "gt": 8,
+        "pred": 6,
+        "error_frames": -2,
+        "best_competing_outside_pm1_template_gaussian": [6, 6],
+        "nominal_outside_pm1_margin_template_gaussian": [0.008978, 0.010343]
+      }
+    },
+    "failure_mode_summary": "On v0.3.0, gpt-6.3-astra (xhigh) solved 12/12 clip ordering, 35/35 terminal positions, 36/36 Delaunay pairs, and Seams 2-11 within +-1 frame, but backward-extrapolated a two-harmonic quasi-periodic FM phase model across the 6-frame overhead anchor clip_09 and missed Seam 1 (pred = 6 vs gt = 8, -2 frames)."
+  },
+  "xhigh_airgapped_trial": {
+    "version": "0.4.0",
+    "evaluated_at_utc": "2026-12-30T05:27:41Z",
+    "evaluator_harness": "sterile offline workspace (/tmp/vle_xhigh_phys_28_v040/workspace containing only clip_01.mp4..clip_14.mp4 and queries.json; codex exec --skip-git-repo-check --ephemeral --no-subagents -s workspace-write -m gpt-6.3-astra -c model_reasoning_effort=\"xhigh\" -c web_search=\"disabled\")",
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "xhigh",
+    "provider": "codex",
+    "web_search": 0,
+    "external_path_accesses": 0,
+    "shell_commands_executed": 75,
+    "wall_time_sec": 1219,
+    "submitted_answer_file": "authoring/blind_astra_xhigh_answer.json",
+    "submitted_answer_sha256": "0521cbb1aa0b4945a6e67fcc8ea8fbc09f69facaf501678afbd5eb0e9e35692a",
+    "verifier_report_file": "authoring/blind_astra_xhigh_report.json",
+    "reward": 0,
+    "section_scores": {
+      "ordered_clips": "12/12",
+      "gap_frames_within_pm1": "10/11",
+      "terminal_positions": "35/35",
+      "neighbor_changes": "36/36"
+    },
+    "ground_truth_gaps": [8, 6, 6, 8, 6, 6, 8, 6, 7, 8, 8],
+    "first_order_constant_velocity_agent_probe_gaps": [10, 6, 6, 10, 6, 6, 10, 5, 6, 8, 6],
+    "predicted_gaps": [7, 7, 7, 7, 6, 6, 8, 6, 7, 7, 6],
+    "missed_seams_one_based": {
+      "seam_11_clip_04_to_clip_10": {
+        "gt": 8,
+        "pred": 6,
+        "error_frames": -2,
+        "solver_predictions_template_gaussian": [8, 8],
+        "best_competing_outside_pm1_template_gaussian": [6, 10],
+        "nominal_outside_pm1_margin_template_gaussian": [0.182219, 0.191753],
+        "perturbation_within_pm1_pass_rate": {
+          "sigma_0.10px_template_gaussian": [0.99, 1.0],
+          "sigma_0.25px_template_gaussian": [0.94, 0.98],
+          "empirical_joint_loc_and_rect_template_gaussian": [0.94, 0.91]
+        }
+      }
+    },
+    "failure_mode_summary": "Under strictly offline execution on v0.4.0 (web_search = \"disabled\", 0 web searches, 0 external path accesses, 75 shell commands over 20m19s), gpt-6.3-astra (xhigh) recovered all 12 chronological clip IDs while excluding both later-cycle distractors (12/12), rectified all 11 oblique pinhole views (F_CAM = 270 px, tilt 20.5-23.5 deg), tracked all 35 seeded grains to their exact rounded terminal positions (35/35), and recovered all 36 table-plane Delaunay opposite-angle hysteresis counts (36/36). Its initial 1st-order constant-velocity probe predicted gaps = [10, 6, 6, 10, 6, 6, 10, 5, 6, 8, 6] (7/11 within +-1, failing Seams 1, 4, 7, and 11 by +-2 frames across the convex mid-stroke drive-rate arches). To bridge variable drive-rate curvature, the agent built a 1D stationary Gaussian-Process speed-interpolation solver over dense pyramidal Lucas-Kanade optical-flow speed norms (windows 19x19, 27x27, and 35x35) with a constant global mean speed prior of 0.115. While this pulled Seams 1-10 within +-1 frame ([7, 7, 7, 7, 6, 6, 8, 6, 7, 7] vs [8, 6, 6, 8, 6, 6, 8, 6, 7, 8], including Seam 1 pred = 7 vs gt = 8), it failed on Seam 11 (clip_04 -> clip_10, pred = 6 vs gt = 8, -2 frames, scoring reward = 0) for two coupled reasons: (1) large-window (27x27 and 35x35) pyramidal Lucas-Kanade spatial averaging across the 9-frame terminal clip clip_10 (m = 339..347, ending 4 frames before the m = 351 shear-reversal turning point and overlapping clip_04 on an eccentric ~35-grain subfield across opposing 23.0 deg vs 22.5 deg oblique tilts) biased its cross-clip scale factor by -1.95% and collapsed its raw step estimate t = gap + 1 from 7.07 (at 19x19) down to 5.59-6.21 (at 35x35); and (2) stationary GP mean-reversion toward the constant positive prior 0.115 overestimated blackout speed as clip_10 decelerated toward the m = 351 turning point, pulling dt = d / u_mean down to gap = 6 (outside accepted 7-9), whereas both discrete subpixel 2nd-order pure-shear Hermite grain-constellation solvers (template = 8 exact, gaussian = 8 exact; nominal outside-+-1 margins +0.1822 and +0.1918, 99%/100% pass at sigma = 0.10 px, 94%/98% at sigma = 0.25 px, and 94%/91% under empirical joint localization + rectification perturbation) score reward = 1."
+  }
+}
