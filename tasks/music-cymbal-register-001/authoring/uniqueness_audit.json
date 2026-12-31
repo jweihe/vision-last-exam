@@ -33,64 +33,100 @@
     {
       "tolerance_frames": 0.47,
       "candidate_rows": 210,
-      "search_nodes": 22216,
+      "search_nodes": 14587,
       "complete_edits": 1
     },
     {
       "tolerance_frames": 0.49,
       "candidate_rows": 225,
-      "search_nodes": 72141,
+      "search_nodes": 45559,
       "complete_edits": 1
     },
     {
       "tolerance_frames": 0.53,
-      "candidate_rows": 275,
-      "search_nodes": 428448,
+      "candidate_rows": 261,
+      "search_nodes": 138846,
       "complete_edits": 1
     }
   ],
   "consistent_tolerance_stability": {
-    "video_decoding": "ffmpeg -vf scale=in_color_matrix=bt601:in_range=tv:out_color_matrix=bt601:out_range=pc -pix_fmt rgb24",
+    "video_decoding": "ffmpeg -f rawvideo -pix_fmt yuv420p + NumPy IEEE-754 ITU-R BT.601 (TV -> PC)",
+    "rig_classifier": "np.percentile(x[:, :16], 95) < 46.0",
     "canonical_tolerance_frames": 0.49,
     "perturbation_bound_frames": 0.03,
     "unperturbed_at_canonical_tol": {
       "tolerance_frames": 0.49,
       "candidate_rows": 225,
-      "search_nodes": 72141,
+      "search_nodes": 45559,
       "complete_edits": 1
     },
-    "unperturbed_existence_threshold_r_max_frames": 0.425546253,
-    "unperturbed_competing_threshold_c_min_frames": 0.568133423,
+    "unperturbed_existence_threshold_r_max_frames": 0.422735831,
+    "unperturbed_competing_threshold_c_min_frames": 0.563658726,
     "unperturbed_uniqueness_interval_frames": [
-      0.425546,
-      0.568133
+      0.422736,
+      0.563659
     ],
-    "worst_case_perturbed_true_residual_frames": 0.485546253,
-    "worst_case_perturbed_competing_residual_frames": 0.508133423,
+    "worst_case_perturbed_true_residual_frames": 0.482735831,
+    "worst_case_perturbed_competing_residual_frames": 0.503658726,
     "consistent_tolerance_interval_under_perturbation_frames": [
-      0.485546,
-      0.508133
+      0.482736,
+      0.503659
     ],
-    "existence_margin_at_canonical_tol_frames": 0.004453747,
-    "uniqueness_margin_at_canonical_tol_frames": 0.018133423,
-    "max_simultaneous_perturbation_bound_at_canonical_tol_frames": 0.032226873,
+    "existence_margin_at_canonical_tol_frames": 0.007264169,
+    "uniqueness_margin_at_canonical_tol_frames": 0.013658726,
+    "max_simultaneous_perturbation_bound_at_canonical_tol_frames": 0.033632084,
     "min_adjacent_candidate_audio_peak_gap_frames": 1.371429,
     "reviewer_four_entry_adversarial_perturbation_at_canonical_tol": {
       "tolerance_frames": 0.49,
-      "candidate_rows": 223,
-      "search_nodes": 60112,
+      "candidate_rows": 225,
+      "search_nodes": 48885,
       "complete_edits": 1
     },
     "monte_carlo_uniform_perturbation_trials_at_canonical_tol": {
       "trials": 200,
       "unique_ground_truth_passes": 200,
       "pass_rate": 1.0
+    },
+    "cross_decoder_reproducibility": {
+      "yuv420p_sha256": "3db49e1f71d2809a2f4cec531a6d55b91d4b3d8af3aaa02848f549cfc3ddf16f",
+      "decoders": {
+        "yuv420p_numpy_bt601": {
+          "stand_top16_p95_max": 35.0,
+          "handheld_top16_p95_min": 57.0,
+          "threshold": 46.0,
+          "complete_edits_by_tol": {
+            "0.47": 1,
+            "0.49": 1,
+            "0.53": 1
+          }
+        },
+        "ffmpeg_default_rgb24": {
+          "stand_top16_p95_max": 34.0,
+          "handheld_top16_p95_min": 56.0,
+          "threshold": 46.0,
+          "complete_edits_by_tol": {
+            "0.47": 1,
+            "0.49": 1,
+            "0.53": 1
+          }
+        },
+        "opencv_videocapture": {
+          "stand_top16_p95_max": 34.0,
+          "handheld_top16_p95_min": 56.0,
+          "threshold": 46.0,
+          "complete_edits_by_tol": {
+            "0.47": 1,
+            "0.49": 1,
+            "0.53": 1
+          }
+        }
+      }
     }
   },
   "wider_tolerance_diagnostic": {
     "tolerance_frames": 0.69,
-    "candidate_rows": 538,
-    "search_nodes": 10587262,
+    "candidate_rows": 552,
+    "search_nodes": 7260895,
     "complete_edits": 64
   },
   "source_audit": {
@@ -674,11 +710,11 @@
     "mfcc_chroma_prediction": {
       "reward": 0,
       "complete_panels": 0,
-      "exact_takes": 5,
-      "correct_delays": 2,
+      "exact_takes": 4,
+      "correct_delays": 1,
       "correct_mutes": 2,
-      "correct_destinations": 8,
-      "exact_live_takes": 3,
+      "correct_destinations": 7,
+      "exact_live_takes": 2,
       "complete_panel_fraction": 0.0
     },
     "cross_slot_templates": {
@@ -696,9 +732,9 @@
       "complete_panels": 0,
       "exact_takes": 16,
       "correct_delays": 4,
-      "correct_mutes": 7,
-      "correct_destinations": 18,
-      "exact_live_takes": 9,
+      "correct_mutes": 6,
+      "correct_destinations": 17,
+      "exact_live_takes": 10,
       "complete_panel_fraction": 0.0
     },
     "affine_scan": {

@@ -292,7 +292,12 @@ def audit(args, tmp):
         assert solutions == [gt]
         report["public_evidence"].append(cert)
     report["consistent_tolerance_stability"] = evidence.stability_certificate(
-        video, sound, tol=evidence.CANONICAL_TOL, delta=evidence.PERTURBATION_BOUND
+        video,
+        sound,
+        tol=evidence.CANONICAL_TOL,
+        delta=evidence.PERTURBATION_BOUND,
+        assets_folder=ASSETS,
+        nominal_rigs=rigs,
     )
     _, report["wider_tolerance_diagnostic"] = evidence.certificate(video, sound, 0.69, max_choices=64)
     report["source_audit"] = source_checks(args.source, tmp, video, rigs, sound, gt)

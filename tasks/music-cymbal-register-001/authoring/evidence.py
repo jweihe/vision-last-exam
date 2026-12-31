@@ -1,11 +1,13 @@
 """Test exact cover of independently measured audiovisual contacts. Public files only.
 
-Video decoding uses explicit ITU-R BT.601 studio-swing (TV -> PC range) YUV420p-to-RGB24
-conversion via FFmpeg (`scale=in_color_matrix=bt601:in_range=tv:out_color_matrix=bt601:out_range=pc`)
-so decoded pixel intensities are bit-identical across OpenCV / libswscale versions.
+Video decoding extracts raw bit-exact ITU-T H.264 `yuv420p` planes via FFmpeg
+(`-f rawvideo -pix_fmt yuv420p`, bypassing `libswscale` platform/SIMD rounding) and
+applies IEEE-754 ITU-R BT.601 studio-swing (`TV -> PC`) conversion in NumPy so decoded
+red-channel intensities are bit-identical across x86_64/arm64, FFmpeg, and OpenCV builds.
 """
 
 import argparse
+from hashlib import sha256
 import itertools
 import json
 from pathlib import Path
@@ -20,7 +22,7 @@ from scipy.signal import find_peaks
 DELAYS = range(-6, 6)
 CANONICAL_TOL = 0.49
 PERTURBATION_BOUND = 0.03
-BT601_FILTER = "scale=in_color_matrix=bt601:in_range=tv:out_color_matrix=bt601:out_range=pc"
+STAND_TOP16_P95_THRESHOLD = 46.0
 
 
 def pair_mean(a):
@@ -28,9 +30,16 @@ def pair_mean(a):
 
 
 def visual_contact(red):
-    """Scale- and shift-adaptive contact response for hand-held vs stand mechanisms."""
+    """Scale- and shift-adaptive contact response for hand-held vs stand mechanisms.
+
+    Suspended-stand cymbals hang at y >= 34 against dark studio curtain (top-16-row
+    95th-percentile <= 35 across all 25 stand takes), whereas hand-held trials bring the
+    performer's illuminated shoulders/arms or raised plates into rows y < 16 (top-16-row
+    95th-percentile >= 57 across all 23 hand-held takes), leaving a 22-gray-level gap
+    around STAND_TOP16_P95_THRESHOLD = 46.0 across BT.601, default FFmpeg, and OpenCV.
+    """
     x = red.astype(np.float32)
-    stand = float(x[:, :36].mean()) < 15.0
+    stand = float(np.percentile(x[:, :16], 95)) < STAND_TOP16_P95_THRESHOLD
     if stand:
         row_energy = gaussian_filter1d(np.percentile(x[:, 34:124], 88, axis=(0, 2)), 2.5)
         y_pk = 34 + int(np.argmax(row_energy))
@@ -80,7 +89,7 @@ def _resolve_ffmpeg() -> str:
 
 
 def decode_bt601_red(video_path: Path) -> np.ndarray:
-    """Decode 240x384x1024 red channel using explicit ITU-R BT.601 studio-range (TV -> PC) matrix."""
+    """Decode 240x384x1024 red channel from bit-exact H.264 yuv420p planes + IEEE-754 BT.601."""
     ff = _resolve_ffmpeg()
     raw = subprocess.check_output(
         [
@@ -89,22 +98,33 @@ def decode_bt601_red(video_path: Path) -> np.ndarray:
             "error",
             "-i",
             str(video_path),
-            "-vf",
-            BT601_FILTER,
             "-f",
             "rawvideo",
             "-pix_fmt",
-            "rgb24",
+            "yuv420p",
             "-",
         ]
     )
-    expected_bytes = 240 * 384 * 1024 * 3
-    assert len(raw) == expected_bytes, f"Expected {expected_bytes} RGB24 bytes, got {len(raw)}"
-    return np.frombuffer(raw, dtype=np.uint8).reshape(240, 384, 1024, 3)[:, :, :, 0].copy()
+    n_frames, height, width = 240, 384, 1024
+    y_size = height * width
+    uv_size = (height // 2) * (width // 2)
+    frame_bytes = y_size + 2 * uv_size
+    expected_bytes = n_frames * frame_bytes
+    assert len(raw) == expected_bytes, f"Expected {expected_bytes} yuv420p bytes, got {len(raw)}"
+    buf = np.frombuffer(raw, dtype=np.uint8).reshape(n_frames, frame_bytes)
+    y_plane = buf[:, :y_size].reshape(n_frames, height, width).astype(np.float32)
+    cr_plane = (
+        buf[:, y_size + uv_size :]
+        .reshape(n_frames, height // 2, width // 2)
+        .repeat(2, axis=1)
+        .repeat(2, axis=2)
+        .astype(np.float32)
+    )
+    red = np.clip(np.rint(1.16438356 * (y_plane - 16.0) + 1.59602679 * (cr_plane - 128.0)), 0.0, 255.0)
+    return red.astype(np.uint8)
 
 
-def picture(folder):
-    red_frames = decode_bt601_red(folder / "wall.avi")
+def _picture_from_frames(red_frames: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
     t = np.empty((12, 4))
     rigs = np.empty((12, 4), dtype=bool)
     for w in range(4):
@@ -113,6 +133,10 @@ def picture(folder):
         for p, cell in enumerate(grid.reshape(12, 60, 128, 256)):
             t[p, w], rigs[p, w] = visual_contact(cell)
     return t, rigs
+
+
+def picture(folder):
+    return _picture_from_frames(decode_bt601_red(folder / "wall.avi"))
 
 
 def waveform(folder):
@@ -229,12 +253,83 @@ def certificate(video, sound, tol, max_choices=50):
     }
 
 
+def cross_decoder_certificate(
+    folder: Path,
+    sound: np.ndarray,
+    nominal_solution: dict,
+    nominal_rigs: np.ndarray,
+) -> dict:
+    """Verify rig classification and unique exact-cover recovery across alternative decoders."""
+    vid_path = folder / "wall.avi"
+    ff = _resolve_ffmpeg()
+    yuv_raw = subprocess.check_output(
+        [ff, "-v", "error", "-i", str(vid_path), "-f", "rawvideo", "-pix_fmt", "yuv420p", "-"]
+    )
+    rgb_raw = subprocess.check_output(
+        [ff, "-v", "error", "-i", str(vid_path), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"]
+    )
+    decoders = {
+        "yuv420p_numpy_bt601": decode_bt601_red(vid_path),
+        "ffmpeg_default_rgb24": np.frombuffer(rgb_raw, dtype=np.uint8)
+        .reshape(240, 384, 1024, 3)[:, :, :, 0]
+        .copy(),
+    }
+    try:
+        import cv2
+
+        cap = cv2.VideoCapture(str(vid_path))
+        cv_frames = []
+        while True:
+            ok, frame = cap.read()
+            if not ok:
+                break
+            cv_frames.append(frame[:, :, 2])
+        cap.release()
+        if len(cv_frames) == 240:
+            decoders["opencv_videocapture"] = np.stack(cv_frames)
+    except ImportError:
+        pass
+
+    results = {"yuv420p_sha256": sha256(yuv_raw).hexdigest(), "decoders": {}}
+    for name, red_frames in decoders.items():
+        t_dec, rigs_dec = _picture_from_frames(red_frames)
+        assert np.array_equal(rigs_dec, nominal_rigs), f"Rig classification mismatch under {name}"
+        stand_max, hand_min = -1.0, 999.0
+        for w in range(4):
+            grid = (
+                red_frames[60 * w : 60 * (w + 1)]
+                .reshape(60, 3, 128, 4, 256)
+                .transpose(1, 3, 0, 2, 4)
+                .reshape(12, 60, 128, 256)
+            )
+            for p in range(12):
+                p95 = float(np.percentile(grid[p, :, :16], 95))
+                if rigs_dec[p, w]:
+                    stand_max = max(stand_max, p95)
+                else:
+                    hand_min = min(hand_min, p95)
+        counts = {}
+        for t_check in (0.47, 0.49, 0.53):
+            sols, _ = certificate(t_dec, sound, t_check)
+            assert sols == [nominal_solution], f"{name} failed unique GT at tol={t_check}: {len(sols)}"
+            counts[str(t_check)] = len(sols)
+        results["decoders"][name] = {
+            "stand_top16_p95_max": round(stand_max, 3),
+            "handheld_top16_p95_min": round(hand_min, 3),
+            "threshold": STAND_TOP16_P95_THRESHOLD,
+            "complete_edits_by_tol": counts,
+        }
+    return results
+
+
 def stability_certificate(
     video: np.ndarray,
     sound: np.ndarray,
     tol: float = CANONICAL_TOL,
     delta: float = PERTURBATION_BOUND,
     monte_carlo_trials: int = 200,
+    assets_folder: Path | None = None,
+    nominal_rigs: np.ndarray | None = None,
 ) -> dict:
     """Certify simultaneous existence and uniqueness at a single consistent tolerance `tol`
     for ALL adversarial timing perturbations bounded by ||dv||_inf <= delta and ||da||_inf <= delta.
@@ -298,8 +393,9 @@ def stability_certificate(
             mc_pass += 1
     assert mc_pass == monte_carlo_trials
 
-    return {
-        "video_decoding": f"ffmpeg -vf {BT601_FILTER} -pix_fmt rgb24",
+    out = {
+        "video_decoding": "ffmpeg -f rawvideo -pix_fmt yuv420p + NumPy IEEE-754 ITU-R BT.601 (TV -> PC)",
+        "rig_classifier": f"np.percentile(x[:, :16], 95) < {STAND_TOP16_P95_THRESHOLD}",
         "canonical_tolerance_frames": tol,
         "perturbation_bound_frames": delta,
         "unperturbed_at_canonical_tol": rep_nom,
@@ -325,6 +421,11 @@ def stability_certificate(
             "pass_rate": round(mc_pass / monte_carlo_trials, 6),
         },
     }
+    if assets_folder is not None and nominal_rigs is not None:
+        out["cross_decoder_reproducibility"] = cross_decoder_certificate(
+            assets_folder, sound, nominal_solution, nominal_rigs
+        )
+    return out
 
 
 if __name__ == "__main__":
@@ -333,11 +434,13 @@ if __name__ == "__main__":
     cli.add_argument("--tol", type=float, default=CANONICAL_TOL)
     cli.add_argument("--verify-stability", action="store_true")
     args = cli.parse_args()
-    v, _ = picture(args.assets)
+    v, rigs = picture(args.assets)
     a, ratios = audio(args.assets)
     choices, report = certificate(v, a, args.tol)
     assert len(choices) == 1
     payload = {"measurement": report, "reconstruction": choices[0]}
     if args.verify_stability:
-        payload["stability"] = stability_certificate(v, a, tol=args.tol)
+        payload["stability"] = stability_certificate(
+            v, a, tol=args.tol, assets_folder=args.assets, nominal_rigs=rigs
+        )
     print(json.dumps(payload, indent=2))

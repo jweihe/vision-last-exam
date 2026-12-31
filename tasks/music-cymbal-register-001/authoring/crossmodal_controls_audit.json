@@ -12,7 +12,7 @@
     "exact_cover_search": {
       "tolerance_frames": 0.47,
       "candidate_rows": 210,
-      "search_nodes": 22216,
+      "search_nodes": 14587,
       "complete_edits": 1
     }
   },
@@ -47,11 +47,11 @@
     "mfcc_chroma_prediction": {
       "reward": 0,
       "complete_panels": 0,
-      "exact_takes": 5,
-      "correct_delays": 2,
+      "exact_takes": 4,
+      "correct_delays": 1,
       "correct_mutes": 2,
-      "correct_destinations": 8,
-      "exact_live_takes": 3
+      "correct_destinations": 7,
+      "exact_live_takes": 2
     },
     "cross_slot_templates": {
       "reward": 0,
@@ -67,9 +67,9 @@
       "complete_panels": 0,
       "exact_takes": 16,
       "correct_delays": 4,
-      "correct_mutes": 7,
-      "correct_destinations": 18,
-      "exact_live_takes": 9
+      "correct_mutes": 6,
+      "correct_destinations": 17,
+      "exact_live_takes": 10
     }
   },
   "modality_ablation_controls": {
@@ -153,12 +153,12 @@
         "max": 0
       },
       "exact_takes": {
-        "mean": 2.915,
-        "std": 1.392,
+        "mean": 2.765,
+        "std": 1.3303,
         "min": 0,
         "p50": 3.0,
         "p95": 5.0,
-        "max": 7
+        "max": 6
       },
       "correct_delays": {
         "mean": 0.63,
@@ -169,18 +169,18 @@
         "max": 3
       },
       "correct_mutes": {
-        "mean": 2.47,
-        "std": 1.315,
+        "mean": 2.32,
+        "std": 1.2197,
         "min": 0,
         "p50": 2.0,
-        "p95": 5.0,
-        "max": 7
+        "p95": 4.0,
+        "max": 6
       },
       "correct_destinations": {
-        "mean": 7.61,
-        "std": 1.9308,
+        "mean": 7.275,
+        "std": 1.9077,
         "min": 2,
-        "p50": 7.5,
+        "p50": 7.0,
         "p95": 11.0,
         "max": 12
       },
@@ -271,11 +271,11 @@
         "max": 0
       },
       "exact_takes": {
-        "mean": 5.76,
-        "std": 2.1383,
+        "mean": 6.285,
+        "std": 2.1963,
         "min": 0,
         "p50": 6.0,
-        "p95": 9.0,
+        "p95": 10.0,
         "max": 12
       },
       "correct_delays": {
@@ -287,27 +287,27 @@
         "max": 4
       },
       "correct_mutes": {
-        "mean": 2.815,
-        "std": 1.543,
+        "mean": 2.885,
+        "std": 1.527,
         "min": 0,
         "p50": 3.0,
         "p95": 6.0,
         "max": 8
       },
       "correct_destinations": {
-        "mean": 7.345,
-        "std": 2.7251,
-        "min": 3,
+        "mean": 7.32,
+        "std": 2.6903,
+        "min": 2,
         "p50": 7.0,
         "p95": 12.0,
-        "max": 14
+        "max": 15
       },
       "exact_live_takes": {
-        "mean": 2.945,
-        "std": 1.6223,
+        "mean": 3.4,
+        "std": 1.7176,
         "min": 0,
         "p50": 3.0,
-        "p95": 6.0,
+        "p95": 7.0,
         "max": 7
       },
       "reward": {
@@ -330,16 +330,16 @@
         "max": 0
       },
       "exact_takes": {
-        "mean": 3.6,
-        "std": 1.7748,
+        "mean": 3.635,
+        "std": 1.7498,
         "min": 0,
-        "p50": 3.5,
+        "p50": 4.0,
         "p95": 7.0,
-        "max": 11
+        "max": 10
       },
       "correct_delays": {
-        "mean": 1.03,
-        "std": 1.0291,
+        "mean": 1.02,
+        "std": 1.0294,
         "min": 0,
         "p50": 1.0,
         "p95": 3.0,
@@ -347,23 +347,23 @@
       },
       "correct_mutes": {
         "mean": 2.875,
-        "std": 1.4351,
+        "std": 1.4246,
         "min": 0,
         "p50": 3.0,
         "p95": 5.0,
         "max": 7
       },
       "correct_destinations": {
-        "mean": 6.495,
-        "std": 2.2869,
+        "mean": 6.49,
+        "std": 2.3537,
         "min": 2,
         "p50": 7.0,
         "p95": 11.0,
-        "max": 13
+        "max": 12
       },
       "exact_live_takes": {
-        "mean": 0.725,
-        "std": 0.8885,
+        "mean": 0.76,
+        "std": 0.8674,
         "min": 0,
         "p50": 1.0,
         "p95": 2.0,
@@ -379,7 +379,7 @@
       }
     }
   },
-  "key_comparison_findings": "1) All six joint baselines score 0/12 complete panels (reward = 0), achieving 4-16 exact takes/48 and 8-18 destinations/36\u2014barely above or indistinguishable from audio-only MILP (3.56 +- 1.81 exact takes, 1.01 +- 1.07 delays, 2.81 +- 1.37 mutes, 6.75 +- 2.51 destinations) and global 48-take shuffled picture (3.60 +- 1.77 exact takes). 2) Even nearest_peak_milp\u2014which receives the 48 measured audio onset peaks (36 direct strikes + 12 specular wall echoes) from evidence.py and true visual onset times from wall.avi, ablating only 1-to-1 peak exclusivity\u2014reaches only 16/48 exact takes, 4/12 delays, 7/12 mutes, and 18/36 destinations (vs 2.92 +- 1.39 exact takes and 7.61 +- 1.93 destinations for panel-deranged picture), proving that sub-frame cross-modal timing AND global 1-to-1 acoustic voice exclusivity are jointly indispensable. 3) Preserving panel identity while shuffling the 4 takes inside each panel raises delays modestly to 4.00 +- 0.00/12 (from panel-level onset density) but collapses mutes to chance (2.81 +- 1.54/12) and exact takes to 5.76 +- 2.14/48. 4) By contrast, the blind gpt-6.3-astra (high) run reached 5/12 complete panels, 32/48 exact takes, 9/12 delays, 10/12 mutes, and 25/36 destinations\u2014far exceeding every audio-only and shuffled-picture control\u2014with 10 of its 11 live destination errors concentrated on suspended-stand (suspeso_*) trials where post-impact plate sway shifted visual onset estimates by 4-8 frames.",
+  "key_comparison_findings": "1) All six joint baselines score 0/12 complete panels (reward = 0), achieving 4-16 exact takes/48 and 7-17 destinations/36\u2014barely above or indistinguishable from audio-only MILP (3.56 +- 1.81 exact takes, 1.01 +- 1.07 delays, 2.81 +- 1.37 mutes, 6.75 +- 2.51 destinations) and global 48-take shuffled picture (3.63 +- 1.75 exact takes). 2) Even nearest_peak_milp\u2014which receives the 48 measured audio onset peaks (36 direct strikes + 12 specular wall echoes) from evidence.py and true visual onset times from wall.avi, ablating only 1-to-1 peak exclusivity\u2014reaches only 16/48 exact takes, 4/12 delays, 6/12 mutes, and 17/36 destinations (vs 2.77 +- 1.33 exact takes and 7.28 +- 1.91 destinations for panel-deranged picture), proving that sub-frame cross-modal timing AND global 1-to-1 acoustic voice exclusivity are jointly indispensable. 3) Preserving panel identity while shuffling the 4 takes inside each panel raises delays modestly to 4.00 +- 0.00/12 (from panel-level onset density) but collapses mutes to chance (2.88 +- 1.53/12) and exact takes to 6.29 +- 2.20/48. 4) By contrast, the blind gpt-6.3-astra (high) run reached 5/12 complete panels, 32/48 exact takes, 9/12 delays, 10/12 mutes, and 25/36 destinations\u2014far exceeding every audio-only and shuffled-picture control\u2014with 10 of its 11 live destination errors concentrated on suspended-stand (suspeso_*) trials where post-impact plate sway shifted visual onset estimates by 4-8 frames.",
   "v0_2_0_high_run_visual_error_attribution": {
     "official_grader_summary": {
       "reward": 0,
